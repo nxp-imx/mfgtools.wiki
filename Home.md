@@ -81,4 +81,5 @@ See some examples on how to use UUU
 
 # L4.9.123_2.3.0_8MM GA
 
+It is first official BSP release to support uuu
 For L4.9.123_2.3.0_8MM GA with i.MX8M Mini, see [[How-to-use-UUU-on-Windows]]
