@@ -50,7 +50,7 @@ from any folder window.
 
 :heavy_exclamation_mark: Open the lower `COM` port to monitor the Cortex A* log messages while UUU is being executed.
 
-### Double click
+### Double click (Not preferred)
 
 When executing from a double click the `uuu.exe` file is executed and looks for the  `uuu.auto` script file (which should be placed in the same folder as `uuu.exe` which is the list of commands UUU executes to download, run or flash the images.
 
@@ -58,13 +58,13 @@ See other examples of UUU scripts on [[Sample-script]].
 
 ### From command line
 
-Other option is to open some shell, for example `CMD` (which is available on any Windows version) or `PorwerShell` (which can be downloaded and installed)
+Prefer user open some shell, for example `CMD` (which is available on any Windows version) or `PorwerShell` (which can be downloaded and installed)
 
 In this option, when executing only `uuu.exe` from the command line, the UUU is executed and reads the file `uuu.auto` for the script to be executed on the target. 
 
 :heavy_exclamation_mark: The `uuu.auto` file can be found inside the `L4.9.123_2.3.0_8mm-ga` pre-built bundle [link].
 
-1. Turn on the board
+1. Setup the board (below steps is example for i.MX8MM Mini EVK boards)
     1. Connect the USB power supply to the `J302` connector (the USB Type-C POWER connector)
     2. Connect the USB Type-C cable to the serial download connector (`J301`) to the host machine
     3. Connect the serial debug (connector `J901`) to the host machine using a USB micro-B cable
