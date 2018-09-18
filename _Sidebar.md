@@ -4,5 +4,9 @@
 
 [[Release-Notes]]
 
+[[Example]]
+
+[[Sample-script]]
+
 [[How-to-use-UUU-on-Windows]]
 
