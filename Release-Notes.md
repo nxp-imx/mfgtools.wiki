@@ -1,4 +1,4 @@
-# 1.1.TDB (Next)
+# 1.1.TBD (Next)
 ## New features
  * Support shell command
  * Support shell command generate dynamic uuu command to burn sequence id, like MAC address
