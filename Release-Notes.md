@@ -1,3 +1,12 @@
+# 1.1.TDB (Next)
+## New features
+ * Support shell command
+ * Support shell command generate dynamic uuu command to burn sequence id, like MAC address
+ * Reduce cpu usage rate at windows platform by increase each bulk transfer size
+ * Added q(quit) to exit shell at -s mode
+## Bug fixes
+ * fixed some typo
+ 
 # 1.1.41
 ## New features
 * Support SDP protocol (i.MX6x, i.MX7, i.MX8M, i.MX8MM)
