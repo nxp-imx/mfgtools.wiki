@@ -16,3 +16,11 @@ To talk with uuu, uboot need enable fastboot.
     CONFIG_FASTBOOT_FLASH_MMC_DEV=1
     CONFIG_EFI_PARTITION=y
     CONFIG_ANDROID_BOOT_IMAGE=y
+
+
+If use SPL, SDP need be enabled.
+ 
+     CONFIG_SPL_USB_HOST_SUPPORT=y 
+     CONFIG_SPL_USB_GADGET_SUPPORT=y
+     CONFIG_SPL_USB_SDP_SUPPORT=y
+     CONFIG_SDP_LOADADDR=0x40400000           # Address need change according system, choose free memory
