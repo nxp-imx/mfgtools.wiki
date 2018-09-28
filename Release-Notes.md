@@ -6,6 +6,9 @@
  * Added q(quit) to exit shell at -s mode
 ## Bug fixes
  * fixed some typo
+ * fixed build script qspi burn failure if file size > 1M
+ * fixed file locked by uuu to prevent user update it.
+ * fixed crash at special uboot size
  
 # 1.1.41
 ## New features
