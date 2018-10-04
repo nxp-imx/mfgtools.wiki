@@ -60,7 +60,7 @@ See other examples of UUU scripts on [[Sample-script]].
 
 Prefer user open some shell, for example `CMD` (which is available on any Windows version) or `PorwerShell` (which can be downloaded and installed)
 
-In this option, when executing only `uuu.exe` from the command line, UUU is executed and reads the file `uuu.auto` for the script to be executed on the target. 
+In this option, when executing only `uuu.exe` from the command line, UUU is executed and reads the file `uuu.auto` in zip file or directory for the script to be executed on the target. 
 
 :heavy_exclamation_mark: The `uuu.auto` file can be found inside the `L4.9.123_2.3.0_8mm-ga` pre-built bundle [here](https://www.nxp.com/webapp/Download?colCode=L4.9.123_2.3.0_8MM_GA&appType=license&location=null&Parent_nodeId=1337699481071706174845&Parent_pageType=product).
 
@@ -71,8 +71,8 @@ In this option, when executing only `uuu.exe` from the command line, UUU is exec
     4. Set the boot mode switches to the `Download Mode` (see sticker or silk on the board)
     5. Turn on the board on ON/OFF switch (`SW101`)
 2. Open `CMD`
-3. Navigate to the folder with the `uuu.exe`, `uuu.auto`, `libusb-1.0.dll`, files and where the images to be installed on the target are located.
-4. Execute `uuu.exe`
+3. Navigate to the folder with the `uuu.exe`, `libusb-1.0.dll`, files and where the images to be installed on the target are located.
+4. Execute `uuu.exe` L4.9.123_2.3.0_8mm-ga.zip
 
 UUU starts the flash process by loading the boot loader to the RAM, and using it to make the copy of the binaries. In case everything works fine the final message shows zero errors. See the image below with UUU execution on `CMD` on the left and the Cortex A53 log message on Putty on the right.
 
