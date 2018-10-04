@@ -37,7 +37,7 @@ UUU starts the flash process by loading the boot loader to the RAM, and using it
 
 [[images/uuu-finish-with-no-error.png]]
 
-:heavy_exclamation_mark: UUU can be used without a `uuu.auto` script. There are some examples on what tasks UUU can perform only from command line on [[Example]]]
+:heavy_exclamation_mark: Default auto.uuu script write image to emmc, if you want to write to other storage please see [[Example]]]
 
 ## How to update only the bootloader on the SDCard
 
