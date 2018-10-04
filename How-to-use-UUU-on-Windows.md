@@ -11,7 +11,7 @@ The files can be downloaded from the [GitHub's Release tab](https://github.com/N
 
 Besides the USB Lib DLL (`libusb-1.0.dll`) file and the application executable file (`uuu.exe`) the target artifacts (such as boot loaders, kernel, and root filesystem images) should in the same folder.
 
-The script file `uuu.auto` is optional and is released inside the IMX BSP Release bundle [link] along with all IMX BSP Release artifacts such as the `.sdcard`, `zImage`, boot loaders and DTB files. 
+The script file `uuu.auto` is optional and is released inside the IMX BSP Release bundle [here](https://www.nxp.com/webapp/Download?colCode=L4.9.123_2.3.0_8MM_GA&appType=license&location=null&Parent_nodeId=1337699481071706174845&Parent_pageType=product) along with all IMX BSP Release artifacts such as the `.sdcard`, `zImage`, boot loaders and DTB files.
 
 :heavy_exclamation_mark: The file `uuu.auto` must be placed in the same folder as the application executable file `uuu.exe`. 
 
@@ -33,7 +33,7 @@ The folder content is:
 12-Sep-18  10:07 AM           292,352 uuu.exe
 ```
 
-:heavy_exclamation_mark: The `uuu.auto` file can be found inside the `L4.9.123_2.3.0_8mm-ga` pre-built bundle [link].
+:heavy_exclamation_mark: The `uuu.auto` file can be found inside the `L4.9.123_2.3.0_8mm-ga` pre-built bundle [here](https://www.nxp.com/webapp/Download?colCode=L4.9.123_2.3.0_8MM_GA&appType=license&location=null&Parent_nodeId=1337699481071706174845&Parent_pageType=product).
 
 ## Install the dependencies
 
@@ -62,7 +62,7 @@ Prefer user open some shell, for example `CMD` (which is available on any Window
 
 In this option, when executing only `uuu.exe` from the command line, the UUU is executed and reads the file `uuu.auto` for the script to be executed on the target. 
 
-:heavy_exclamation_mark: The `uuu.auto` file can be found inside the `L4.9.123_2.3.0_8mm-ga` pre-built bundle [link].
+:heavy_exclamation_mark: The `uuu.auto` file can be found inside the `L4.9.123_2.3.0_8mm-ga` pre-built bundle [here](https://www.nxp.com/webapp/Download?colCode=L4.9.123_2.3.0_8MM_GA&appType=license&location=null&Parent_nodeId=1337699481071706174845&Parent_pageType=product).
 
 1. Setup the board (below steps is example for i.MX8MM Mini EVK boards)
     1. Connect the USB power supply to the `J302` connector (the USB Type-C POWER connector)
