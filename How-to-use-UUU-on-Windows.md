@@ -21,8 +21,6 @@ The list of dependencies to use UUU on Windows are listed below.
 
 :heavy_exclamation_mark: Open the lower `COM` port to monitor the Cortex A* log messages while UUU is being executed.
 
-When executing only `uuu.exe` from the command line, UUU is executed and reads the file `uuu.auto` in zip file or directory for the script to be executed on the target. 
-
 1. Setup the board (below steps is example for i.MX8MM Mini EVK boards)
     1. Connect the USB power supply to the `J302` connector (the USB Type-C POWER connector)
     2. Connect the USB Type-C cable from the serial download connector (`J301`) to the host machine
