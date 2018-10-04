@@ -9,8 +9,6 @@ To use UUU on windows the following files are required.
 
 The files can be downloaded from the [GitHub's Release tab](https://github.com/NXPmicro/mfgtools/releases)
 
-Besides the USB Lib DLL (`libusb-1.0.dll`) file and the application executable file (`uuu.exe`) the target artifacts (such as boot loaders, kernel, and root filesystem images) should be in the same folder.
-
 ## Install the dependencies
 
 The list of dependencies to use UUU on Windows are listed below.
