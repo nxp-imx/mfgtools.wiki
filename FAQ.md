@@ -6,6 +6,10 @@
 
   sudo uuu xxx
 
+* **Some iMX8mm(845) chip failure write at linux system**
+
+  Need apply ROM patch, contact FAE to get it.
+
 * **Boot fail after burn > 4G patch**
   
   uboot need below patch
