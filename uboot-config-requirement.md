@@ -31,15 +31,16 @@ https://source.codeaurora.org/external/imx/uboot-imx/log/?h=imx_v2017.03_4.9.123
 
 About Fastboot enable:
 
-719651a MLK-18257-1 Enable fastboot support in qxp mek board
-d5226a3 MLK-18257-2: fix fastboot build warning
-219c989 MLK-18257-3 run fastboot if initramfs is in validate
-09b1876 MLK-18257-4 use another method check if need run bootcmd_mfg
-3b1fa9d MLK-18257-5 enhence fastboot uboot cmd
-ca96e0b MLK-18406 fastboot support all partition
+     719651a MLK-18257-1 Enable fastboot support in qxp mek board
+     d5226a3 MLK-18257-2: fix fastboot build warning
+     219c989 MLK-18257-3 run fastboot if initramfs is in validate
+     09b1876 MLK-18257-4 use another method check if need run bootcmd_mfg
+     3b1fa9d MLK-18257-5 enhence fastboot uboot cmd
+     ca96e0b MLK-18406 fastboot support all partition
 
 About uboot SDP enable: 
-192a26d MLK-18707-1: SDP: use CONFIG_SDP_LOADADDR as default load address
-9764fb2 MLK-18707-2 iMX8M enable fastboot as default
-db9a634 MLK-18862 imx8mm uuu can write emmc by fastboot
+     
+     192a26d MLK-18707-1: SDP: use CONFIG_SDP_LOADADDR as default load address
+     9764fb2 MLK-18707-2 iMX8M enable fastboot as default
+     db9a634 MLK-18862 imx8mm uuu can write emmc by fastboot
 
