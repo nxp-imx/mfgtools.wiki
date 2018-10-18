@@ -10,7 +10,7 @@
 
   Need apply ROM patch, contact FAE to get it.
 
-* **Boot fail after burn > 4G patch**
+* **Boot fail after burn > 4G Image**
   
   uboot need below patch
 
