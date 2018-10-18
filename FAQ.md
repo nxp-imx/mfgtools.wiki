@@ -6,7 +6,7 @@
 
   sudo uuu xxx
 
-* Boot from after burn > 4G patch
+* Boot fail after burn > 4G patch
   
   uboot need below patch
 
