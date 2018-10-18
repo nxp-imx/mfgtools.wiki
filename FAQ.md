@@ -1,12 +1,12 @@
-* Win7 can't found driver
+* **Win7 can't found driver**
   
   Need install winusb driver, you can use https://zadig.akeo.ie/ to install winusb driver
 
-* Linux: Open device failure
+* **Linux: Open device failure**
 
   sudo uuu xxx
 
-* Boot fail after burn > 4G patch
+* **Boot fail after burn > 4G patch**
   
   uboot need below patch
 
