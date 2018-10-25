@@ -1,4 +1,9 @@
 # 1.1.TBD (Next)
+## New features
+ * Support decompress bz2 file,  sdcard.bz2/* means decompress it.
+ * Support enter shell after run script
+## Bug fixes
+ * Fix mx6 boot failure when enable security
 
 # 1.1.81
 ## New features
