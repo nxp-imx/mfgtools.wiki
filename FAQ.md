@@ -10,7 +10,7 @@
 
   Need apply ROM patch, contact FAE to get it.
 
-* **How to use absolute path in scripts **
+* **How to use absolute path in scripts**
  
   Default all paths in script is related uuu scripts. if you want to use absolute path in scripts
   Add ">" in path like
