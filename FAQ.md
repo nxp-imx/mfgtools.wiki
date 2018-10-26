@@ -10,6 +10,12 @@
 
   Need apply ROM patch, contact FAE to get it.
 
+* **How to use absolute path in scripts **
+ 
+  Default all paths in script is related uuu scripts. if you want to use absolute path in scripts
+  Add ">" in path like
+  >/home/xxx
+
 * **Boot fail after burn > 4G Image**
   
   uboot need below patch
