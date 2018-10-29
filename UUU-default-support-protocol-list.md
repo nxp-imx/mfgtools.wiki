@@ -27,17 +27,58 @@ UUU is scripted base multi protocol system.
 
 ## SDP:   i.MX6/7 ROM download protocol
 
-### Supported command: 
-       
+### Supported command:
+ 
+       # Run DCD from image with ivt header
        dcd   -f  <filename>  
+
+       # write image to address.  
+       # ivt 0 means write to the address, which ivt pointer
        write -f  <filename> [-addr 0x000000] [-ivt 0]
+
+       # jump to image with ivt header
        jump  -f  <filename> [-ivt 0]
+
+       # boot image, include (dcd, write and jump three commands)
        boot  -f  <filename> [-nojump]
 
-SDPU:  uboot implement simplified ROM SDP protocol
+## SDPU:  uboot implement simplified ROM SDP protocol
+       
+Uboot implemented i.MX 6/7 ROM SDP protocol. The support command the same as SDP.
 
-SDPS:  i.MX8QXP and i.MX8QM ROM download protocol
+See below for uboot requirement
+[uboot config](uboot-config-requirement)
 
-FB:    Android fastboot protocol
+## SDPS:  i.MX8QXP and i.MX8QM ROM download protocol
 
-FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
+       # send image by sdp command.
+       boot  -f  <filename> [-offset 0x0000]
+
+## FB:    Android fastboot protocol
+
+refer [fastboot protocol](https://android.googlesource.com/platform/system/core/+/android-sdk-4.4.2_r1/fastboot/fastboot_protocol.txt)
+
+See below for uboot requirement
+[uboot config](uboot-config-requirement)
+
+Support command:
+
+       getvar
+       ucmd <any uboot command>
+       acmd <any never returned uboot command, like booti, reboot>
+       
+       # partition "all" means whole device.
+       flash [-raw2sparse] <partition> <filename>
+       download -f <filename>
+
+Variable | Description
+---------|------------
+`fastboot_dev`|fastboot flash device, support mmc and sata
+`fastboot_buffer`|fastboot download buffer adddress
+`fastboot_bytes`|fastboot download file size
+`emmc_dev`|eMMC device number
+`sd_dev`|sd slot device number
+`bootk` | general kernel boot commmand, "bootz" for arm32, "booti" for arm64
+
+
+## FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
