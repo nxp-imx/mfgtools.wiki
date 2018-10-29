@@ -2,6 +2,8 @@ Welcome to the UUU (Universal Update Utility). This is an evolution of MFGTools 
 
 With the time, the need for an update utility portable to Linux and Windows increased. UUU have the same usage on both Windows and Linux. It means the same script works on both OS.
 
+[inside uuu] UUU-default-support-protocol-list
+
 # Usage
 
     uuu (Universal Update Utility) for nxp imx chips -- lib1.1.61-7-g5b4b715
