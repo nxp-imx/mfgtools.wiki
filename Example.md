@@ -19,24 +19,6 @@
 
     uuu android.zip
 
-# Talk with fastboot
-
-## boot linux kernel
-
-    uuu FB: ucmd setenv fastboot_buffer ${loadaddr}
-    uuu FB: download –f Image
-    uuu FB: ucmd setenv fastboot_buffer ${fdt_addr}
-    uuu FB: download –f imx8qxp_mek.dtb
-    uuu FB: acmd booti ${loadaddr} - ${fdt_addr}
-
-Extended environment for fastboot
-
-    fastboot_buffer      Image download address
-    fastboot_bytes       reflect previous download image byte size 
-
-## write image to emmc
-
-    uuu FB: flash -raw2sparse all <image file>
 
 # built-in script
 
@@ -58,3 +40,23 @@ Extended environment for fastboot
    uuu -d -m 1:3: 4:1 boardB_uuu.auto          monitor port 1:3 and 4:1 for boardsB. 
 
 **Note: please avoid monitor the same port by difference uuu instance, which cause unexpected result.**        
+
+
+# Talk with fastboot
+
+## boot linux kernel
+
+    uuu FB: ucmd setenv fastboot_buffer ${loadaddr}
+    uuu FB: download –f Image
+    uuu FB: ucmd setenv fastboot_buffer ${fdt_addr}
+    uuu FB: download –f imx8qxp_mek.dtb
+    uuu FB: acmd booti ${loadaddr} - ${fdt_addr}
+
+Extended environment for fastboot
+
+    fastboot_buffer      Image download address
+    fastboot_bytes       reflect previous download image byte size 
+
+## write image to emmc
+
+    uuu FB: flash -raw2sparse all <image file>
