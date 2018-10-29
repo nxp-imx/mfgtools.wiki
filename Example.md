@@ -17,12 +17,12 @@
 
 ## Burn Android Image to eMMC
 
-    uuu android.zip
+    uuu android.zip (not implement default yet)
 
 
 ## Burn yocto Image to eMMC
 
-   uuu L4.9.123_2.3.0_8mm-ga.zip
+    uuu L4.9.123_2.3.0_8mm-ga.zip
 
 # Built-in script
 
