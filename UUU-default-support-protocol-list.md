@@ -73,7 +73,7 @@ Support command:
 
 Variable | Description
 ---------|------------
-`fastboot_dev`|fastboot flash device, support mmc and sata
+`fastboot_dev`|fastboot flash device, support "mmc" and "sata"
 `fastboot_buffer`|fastboot download buffer adddress
 `fastboot_bytes`|fastboot download file size
 `emmc_dev`|eMMC device number
