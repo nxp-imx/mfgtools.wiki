@@ -8,7 +8,7 @@ With the time, the need for an update utility portable to Linux and Windows incr
 
 <<UUU-default-support-protocol-list>>
 
-# Usage
+== Usage
 ....
     uuu (Universal Update Utility) for nxp imx chips -- lib1.1.61-7-g5b4b715
 
@@ -108,7 +108,7 @@ With the time, the need for an update utility portable to Linux and Windows incr
      SDP: jump -f u-boot-dtb.imx -ivt
 ....
 
-# Uboot fastboot environment
+== Uboot fastboot environment
 
 .Table Fastboot environment
 |===
@@ -120,14 +120,14 @@ With the time, the need for an update utility portable to Linux and Windows incr
 | `sd_dev`|          sd slot device number
 |===
 
-# Example
+== Example
 
 See some examples on how to use UUU
  
  * <<Example>>
  * <<Sample-script>>
 
-# L4.9.123_2.3.0_8MM GA
+== L4.9.123_2.3.0_8MM GA
 
 It is first official BSP release to support uuu
 For L4.9.123_2.3.0_8MM GA with i.MX8M Mini, see <<How-to-use-UUU-on-Windows>>
