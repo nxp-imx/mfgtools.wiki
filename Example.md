@@ -40,8 +40,11 @@ Extended environment for fastboot
 
 # built-in script
 
-    uuu -b emmc bootloader              Write bootloader to emmc
-    uuu -b qspi bootloader              write bootloader to sd
+    uuu -b emmc bootloader                           Write bootloader to emmc
+    uuu -b emmc_all bootloader rootfs.sdcard         Write rootfs to emmc
+    uuu -b emmc_all bootloader rootfs.sdcard.bz2/*   Decompress rootfs and write rootfs to emmc
+    uuu -b qspi qspi_bootloader                      write bootloader to sd
+    uuu -b qspi qspi_bootloader m4image              write m4image to qpsi
  
 # multi boards support
 
