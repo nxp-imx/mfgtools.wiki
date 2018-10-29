@@ -20,7 +20,11 @@
     uuu android.zip
 
 
-# built-in script
+## Burn yocto Image to eMMC
+
+   uuu L4.9.123_2.3.0_8mm-ga.zip
+
+# Built-in script
 
     uuu -b emmc bootloader                           Write bootloader to emmc
     uuu -b emmc_all bootloader rootfs.sdcard         Write rootfs to emmc
