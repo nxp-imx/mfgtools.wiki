@@ -89,10 +89,10 @@ Support command:
      acmd <any kernel command> don't wait for command finish
      sync                      wait for acmd processs finish.
      ucp <soure> <destinate>   copy file from/to target
-                                                T:<filename> means target board file.
-                                                T:- means copy data to target's stdio pipe.
-                                                copy image T:/root/image ;download image to path /root/image
-                                                copy T:/root/image image ;upload /root/image to file image.
+                               T:<filename> means target board file.
+                               T:- means copy data to target's stdio pipe.
+                               copy image T:/root/image ;download image to path /root/image
+                               copy T:/root/image image ;upload /root/image to file image.
      
 Example for transfer big file
 
@@ -103,6 +103,6 @@ Example for transfer big file
 
 Linux environment:
  
-      Each command in separate process so environment can not be affect next command. Use below method to workaround this problem.
+Each command in separate process so environment can not be affect next command. Use below method to workaround this problem.
 
       FBK: ucmd source /tmp/mtd.sh; flash_erase /dev/mtd${nandrootfs} 0 0
