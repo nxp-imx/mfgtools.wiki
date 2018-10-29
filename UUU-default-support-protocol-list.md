@@ -82,3 +82,27 @@ Variable | Description
 
 
 ## FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
+
+Support command:
+
+     ucmd <any kernel command> and wait for command finish
+     acmd <any kernel command> don't wait for command finish
+     sync                      wait for acmd processs finish.
+     ucp <soure> <destinate>   copy file from/to target
+                                                T:<filename> means target board file.
+                                                T:- means copy data to target's stdio pipe.
+                                                copy image T:/root/image ;download image to path /root/image
+                                                copy T:/root/image image ;upload /root/image to file image.
+     
+Example for transfer big file
+
+      acmd tar -            ; run tar background and get data from stdio
+      ucp rootfs.tar.gz T:- ; send to target stdio pipe
+      sync                  ; wait for tar process exit.
+
+
+Linux environment:
+ 
+      Each command in separate process so environment can not be affect next command. Use below method to workaround this problem.
+
+      FBK: ucmd source /tmp/mtd.sh; flash_erase /dev/mtd${nandrootfs} 0 0
