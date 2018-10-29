@@ -1,3 +1,5 @@
+UUU is scripted base multi protocol system. 
+
 Build in config:
 
         Pctl     Chip            Vid     Pid     BcdVersion
@@ -24,6 +26,13 @@ Build in config:
 
 
 SDP:   i.MX6/7 ROM download protocol
+       
+       Supported command: 
+       
+       dcd   -f  <filename>  
+       write -f  <filename> [-addr 0x000000] [-ivt 0]
+       jump  -f  <filename> [-ivt 0]
+       boot  -f  <filename> [-nojump]
 
 SDPU:  uboot implement simplified ROM SDP protocol
 
