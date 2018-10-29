@@ -1,9 +1,12 @@
+## Sample Scripts
+
 This pages list some examples on scripts to help UUU to make some tasks automatically.
 
 Copy the source code to the file `uuu.auto` and execute the application executable file.
 
-# Download spl and uboot for imx8mm and imx8mq
+### Download spl and uboot for imx8mm and imx8mq
 
+....
     uuu_version 1.0.1
     SDP: boot -f _flash.bin
     # This command will be run when use SPL
@@ -11,9 +14,11 @@ Copy the source code to the file `uuu.auto` and execute the application executab
     SDPU: write -f _flash.bin -offset 0x57c00
     SDPU: jump
     SDPU: done
+....
 
-# Burn bootloader to eMMC boot partition
+### Burn bootloader to eMMC boot partition
 
+....
     uuu_version 1.0.1
     SDP: boot -f _flash.bin
     # This command will be run when use SPL
@@ -29,9 +34,11 @@ Copy the source code to the file `uuu.auto` and execute the application executab
     FB: flash bootloader _flash.bin
     FB: ucmd mmc partconf ${emmc_dev} 0 1 0
     FB: Done
+....
 
-# Burn android to eMMC
+#### Burn android to eMMC
 
+....
     uuu_version 1.0.1
     SDP: boot -f _flash.bin
     # This command will be run when use SPL
@@ -61,9 +68,11 @@ Copy the source code to the file `uuu.auto` and execute the application executab
     FB: flash bootloader u-boot-imx8qxp.imx
     FB: ucmd mmc partconf ${emmc_dev} 0 1 0
     FB: Done
+....
 
-# Burn yocto image to eMMC
-    
+#### Burn yocto image to eMMC
+
+....    
     uuu_version 1.0.1
 
     SDP: boot -f _flash.bin
@@ -111,9 +120,11 @@ Copy the source code to the file `uuu.auto` and execute the application executab
     FBK: Sync
     FBK: ucmd umount /mnt/ext3
     FBK: DONE
+....
 
-# Download kernel and mount nfs by usb ncm
+#### Download kernel and mount nfs by usb ncm
 
+....
     uuu_version 1.0.1
 
     # Please replace below item with actual name
@@ -142,3 +153,4 @@ Copy the source code to the file `uuu.auto` and execute the application executab
     #FB: ucmd setenv bootargs console=${console},${baudrate} nfsroot=${nfsroot}
     FB: acmd ${kboot} ${loadaddr} ${initrd_addr} ${fdt_addr}
     FB: done
+....
