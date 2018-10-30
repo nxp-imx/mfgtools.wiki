@@ -23,7 +23,7 @@ UUU design as common library and UI. So user can easily integrate into their too
 
 *Windows 7 user need install winusb driver. A application can do that. https://zadig.akeo.ie/[]*
 
-=== Topical Usage
+=== Typical Usage
 
 Download uboot
 ....
@@ -52,7 +52,7 @@ uuu L4.9.123_2.3.0_8mm-ga.zip
 
 More usage please refer <<Example>>
 
-=== Topical Script
+=== Typical Script
 
 uuu's script is plain text file
 
