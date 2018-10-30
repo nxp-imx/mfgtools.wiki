@@ -7,10 +7,12 @@ Introduction
 ------------
 include::Home[]
 
-## Syntactic 
+Syntactic
+--------- 
 include::cmdhelp[]
 
-## Usage Example
+Usage Example
+-------------
 include::Example[Example Usage]
 
 ## Sample scripts
