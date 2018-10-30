@@ -1,30 +1,30 @@
-### Basic 
+=== Basic 
 
-#### Download boot loader for imx6\imx7
+==== Download boot loader for imx6\imx7
 
     uuu uboot.imx
 
-#### Download boot loader for imx8qxp
+==== Download boot loader for imx8qxp
 
     uuu flash.bin
 
-#### Download SPL and uboot, such as imx8mq.
+==== Download SPL and uboot, such as imx8mq.
 
     uuu sdp: boot -f flash.bin
     uuu sdpu: delay 1000
     uuu sdpu: write -f flash.bin -offset 0x57c00
     uuu sdpu: jump
 
-#### Burn Android Image to eMMC
+==== Burn Android Image to eMMC
 
     uuu android.zip (not implement default yet)
 
 
-#### Burn yocto Image to eMMC
+==== Burn yocto Image to eMMC
 
     uuu L4.9.123_2.3.0_8mm-ga.zip
 
-### Built-in script
+=== Built-in script
 
     uuu -b emmc bootloader                           Write bootloader to emmc
     uuu -b emmc_all bootloader rootfs.sdcard         Write rootfs to emmc
@@ -32,13 +32,13 @@
     uuu -b qspi qspi_bootloader                      write bootloader to sd
     uuu -b qspi qspi_bootloader m4image              write m4image to qpsi
  
-### multi boards support
+=== multi boards support
 
-#### For the same boards
+==== For the same boards
 
    uuu -d uuu.auto                      The same boards connected
 
-#### For the difference boards
+==== For the difference boards
 
    uuu -d -m 1:1 2:1 boardA_uuu.auto           monitor port 1:1 and 2:1 for boardsA.
    uuu -d -m 1:3: 4:1 boardB_uuu.auto          monitor port 1:3 and 4:1 for boardsB. 
@@ -46,9 +46,9 @@
 **Note: please avoid monitor the same port by difference uuu instance, which cause unexpected result.**        
 
 
-### Talk with fastboot
+=== Talk with fastboot
 
-##### boot linux kernel
+==== boot linux kernel
 
     uuu FB: ucmd setenv fastboot_buffer ${loadaddr}
     uuu FB: download –f Image
@@ -61,6 +61,6 @@ Extended environment for fastboot
     fastboot_buffer      Image download address
     fastboot_bytes       reflect previous download image byte size 
 
-#### write image to emmc
+==== write image to emmc
 
     uuu FB: flash -raw2sparse all <image file>
