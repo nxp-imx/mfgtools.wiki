@@ -36,9 +36,9 @@ Built in config:
 |===
 
 
-### SDP:   i.MX6/7 ROM download protocol
+=== SDP:   i.MX6/7 ROM download protocol
 
-#### Supported command:
+==== Supported command:
  
 Run DCD from image with ivt header
 ....
@@ -61,28 +61,28 @@ boot image, include (dcd, write and jump three commands)
 boot  -f  <filename> [-nojump]
 ....
 
-### SDPU:  uboot implement simplified ROM SDP protocol
+=== SDPU:  uboot implement simplified ROM SDP protocol
        
 Uboot implemented i.MX 6/7 ROM SDP protocol. The support command the same as SDP.
 
 See below for uboot requirement
 <<uboot config>>[uboot-config-requirement]
 
-### SDPS:  i.MX8QXP and i.MX8QM ROM download protocol
+=== SDPS:  i.MX8QXP and i.MX8QM ROM download protocol
 
 send image by sdp command.
 ....
 boot  -f  <filename> [-offset 0x0000]
 ....
 
-### FB:    Android fastboot protocol
+=== FB:    Android fastboot protocol
 
 refer https://android.googlesource.com/platform/system/core/+/android-sdk-4.4.2_r1/fastboot/fastboot_protocol.txt[fast boot protocol]
 
 See below for uboot requirement
 <<uboot-config-requirement>>
 
-#### Support command:
+==== Support command:
 ....
 getvar
 ucmd <any uboot command>
@@ -109,9 +109,9 @@ FB[-t 10000]: ucmd <any uboot command>
 | `sd_dev`|          sd slot device number
 |===
 
-### FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
+=== FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
 
-#### Support command:
+==== Support command:
 ....
 ucmd <any kernel command> and wait for command finish
 acmd <any kernel command> don't wait for command finish
