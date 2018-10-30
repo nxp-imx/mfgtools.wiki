@@ -23,6 +23,35 @@ UUU design as common library and UI. So user can easily integrate into their too
 
 *Windows 7 user need install winusb driver. A application can do that. https://zadig.akeo.ie/[]*
 
+== Topic Usage
+
+Download uboot
+....
+uuu bootloader
+....
+
+Burn uboot into emmc
+....
+uuu -b emmc bootloader
+....
+
+Burn rootfs image into emmc
+....
+uuu -b emmc_all bootloader rootfs.sdcard
+....
+
+Decompress rootfs image and burn into emmc (since 1.1.87)
+....
+uuu -b emmc_all bootloader rootfs.sdcard.bz2/*
+....
+
+Burn release image into emmc
+....
+uuu L4.9.123_2.3.0_8mm-ga.zip
+.... 
+
+More usage please refer <<Example>>
+
 == Uboot fastboot environment
 
 .Table Fastboot environment
