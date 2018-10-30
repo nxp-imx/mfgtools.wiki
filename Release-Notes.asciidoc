@@ -3,6 +3,7 @@
 ==== New features
  * Support decompress bz2 file,  sdcard.bz2/* means decompress it.
  * Support enter shell after run script
+
 ==== Bug fixes
  * Fix mx6 boot failure when enable security
 
@@ -12,6 +13,7 @@
  * Support shell command generate dynamic uuu command to burn sequence id, like MAC address
  * Reduce cpu usage rate at windows platform by increase each bulk transfer size
  * Added q(quit) to exit shell at -s mode
+
 ==== Bug fixes
  * fixed some typo
  * fixed build script qspi burn failure if file size > 1M
