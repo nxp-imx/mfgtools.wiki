@@ -93,7 +93,7 @@ The below table environment may be used when write uuu script
 
 === What Firmware Need 
 [options="header"]
-|==========================================================================================
+|===
 | What you want  | Firmware Need
 | Download bootloader |  N/A
 | Burn Image to eMMC/SD | uboot with fastboot enable
@@ -102,7 +102,7 @@ The below table environment may be used when write uuu script
 | Need linux shell cmd such as fdisk | uboot(1), linux kernel\initramfs\uboot\dtb
 | Boot linux kenrel with rootfs already in eMMC |  uboot with fastboot enable
 | Boot Linux kernel with nfs over USB | uboot with fastboot enable, initramfs, kernel dtb
-|===========================================================================================
+|===
 
 (1) prefer enable fastboot. If ROM HID support write additional image to DDR place, you can write kernel\dtb\initramfs to ddr before jump to uboot. Enable fastboot give more flexibility to change kernel command line.   
 
