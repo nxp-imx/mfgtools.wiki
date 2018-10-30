@@ -25,6 +25,7 @@ Built in config:
         FB:                      0x18d1  0x0d02
 ....
 
+
 ### SDP:   i.MX6/7 ROM download protocol
 
 #### Supported command:
