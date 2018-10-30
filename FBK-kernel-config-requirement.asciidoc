@@ -1,4 +1,5 @@
 Some kernel config required
+
 * USB CONFIG FS need be built-in
 * One of UDC driver and PHY need be built-in      
 * Funnction FS need be enabled
