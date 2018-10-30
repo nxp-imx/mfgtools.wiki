@@ -3,6 +3,9 @@
 ## Introduction
 include::Home[]
 
+## Syntactic 
+include::cmdhelp[]
+
 ## Usage Example
 include::Example[Example Usage]
 
