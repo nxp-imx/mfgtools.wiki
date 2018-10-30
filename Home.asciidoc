@@ -101,7 +101,7 @@ The below table environment may be used when write uuu script
 | Burn Image into Nand flash |  uboot(1), linux kernel\initramfs\uboot\dtb
 | Need linux shell cmd such as fdisk | uboot(1), linux kernel\initramfs\uboot\dtb
 | Boot linux kenrel with rootfs already in eMMC |  uboot with fastboot enable
-| Boot Linux kernel with nfs over USB | uboot with fastboot enable, initramfs, kernel dtb
+| Boot Linux kernel with nfs over USB | uboot with fastboot enable, initramfs
 |===
 
 (1) prefer enable fastboot. If ROM HID support write additional image to DDR place, you can write kernel\dtb\initramfs to ddr before jump to uboot. Enable fastboot give more flexibility to change kernel command line.   
