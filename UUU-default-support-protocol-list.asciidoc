@@ -25,6 +25,16 @@ Built in config:
         FB:                      0x18d1  0x0d02
 ....
 
+.Table UUU Protocol to USB lower level Map
+|===
+| UUU Protocol | USB Low level transfer
+| SDP |   HID
+| SDPU | HID
+| SDPS |  HID
+| FB |  winusb (windows), raw transfer by libusb
+| FBK | winusb (windows), raw transfer by libusb
+|===
+
 
 ### SDP:   i.MX6/7 ROM download protocol
 
