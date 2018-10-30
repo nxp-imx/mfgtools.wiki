@@ -68,7 +68,7 @@ Copy the source code to the file `uuu.auto` and execute the application executab
     FB: Done
 ....
 
-#### Burn yocto image to eMMC
+#### Burn yocto image to eMMC by linux kernel
 
 ....    
     uuu_version 1.0.1
