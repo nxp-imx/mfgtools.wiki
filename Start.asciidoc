@@ -1,7 +1,10 @@
-# UUU (Universal Update Utility) 
+UUU (Universal Update Utility)
+==============================
+Frank Li <Frank.li@nxp.com>
+:website: https://github.com/NXPmicro/mfgtools
 
-## Introduction
-include::Home[]
+Introduction
+------------
 
 ## Syntactic 
 include::cmdhelp[]
