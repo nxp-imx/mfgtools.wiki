@@ -52,7 +52,34 @@ uuu L4.9.123_2.3.0_8mm-ga.zip
 
 More usage please refer <<Example>>
 
-== Uboot fastboot environment
+== Topic Script
+
+uuu's script is plain txt
+
+first line must be
+....
+uuu_version 1.0.1
+....
+
+Version show minimize version of uuu to run this script.
+
+Then flow uuu commands.
+
+UUU command format as
+
+PROTOCOL: CMD
+
+The below is example to boot uboot for imx6 and imx7. 
+....
+uuu_version 1.0.1
+SDP: dcd -f u-boot.imx
+SDP: write -f u-boot.imx -ivt 0
+SDP: jump -f u-boot.imx -ivt 0
+....
+
+more sample scripts see <<Sample-script>>
+
+The below table environment may be used when write uuu script
 
 .Table Fastboot environment
 |===
@@ -63,13 +90,6 @@ More usage please refer <<Example>>
 | `emmc_dev`|        eMMC device number
 | `sd_dev`|          sd slot device number
 |===
-
-== Example
-
-See some examples on how to use UUU
- 
- * <<Example>>
- * <<Sample-script>>
 
 == L4.9.123_2.3.0_8MM GA
 
