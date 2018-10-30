@@ -25,6 +25,8 @@ UUU design as common library and UI. So user can easily integrate into their too
 
 === Typical Usage
 
+Set board boot pin to serial download mode. Generally iMX ROM will fail back to usb serial download mode if boot failure. 
+
 Download uboot
 ....
 uuu bootloader
