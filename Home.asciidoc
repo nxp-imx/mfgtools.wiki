@@ -16,14 +16,14 @@ UUU is command line tools. look like
 
 UUU design as common library and UI. So user can easily integrate into their tools with uuu library. UUU also easy run in any scripts. 
 
-== Running environment
+=== Running environment
 
 * Windows 10, 64bit
 * Ubuntu 16.14 or above, 64bit
 
 *Windows 7 user need install winusb driver. A application can do that. https://zadig.akeo.ie/[]*
 
-== Topical Usage
+=== Topical Usage
 
 Download uboot
 ....
@@ -52,7 +52,7 @@ uuu L4.9.123_2.3.0_8mm-ga.zip
 
 More usage please refer <<Example>>
 
-== Topical Script
+=== Topical Script
 
 uuu's script is plain text file
 
@@ -91,7 +91,22 @@ The below table environment may be used when write uuu script
 | `sd_dev`|          sd slot device number
 |===
 
-== L4.9.123_2.3.0_8MM GA
+=== What Firmware Need 
+[options="header"]
+|==========================================================================================
+| What you want  | Firmware Need
+| Download bootloader |  N/A
+| Burn Image to eMMC/SD | uboot with fastboot enable
+| Burn Image to qspi\spi\nor |  uboot with fastboot enable
+| Burn Image into Nand flash |  uboot(1), linux kernel\initramfs\uboot\dtb
+| Need linux shell cmd such as fdisk | uboot(1), linux kernel\initramfs\uboot\dtb
+| Boot linux kenrel with rootfs already in eMMC |  uboot with fastboot enable
+| Boot Linux kernel with nfs over USB | uboot with fastboot enable, initramfs, kernel dtb
+|===========================================================================================
+
+(1) prefer enable fastboot. If ROM HID support write additional image to DDR place, you can write kernel\dtb\initramfs to ddr before jump to uboot. Enable fastboot give more flexibility to change kernel command line.   
+
+=== L4.9.123_2.3.0_8MM GA
 
 It is first official BSP release to support uuu
 For L4.9.123_2.3.0_8MM GA with i.MX8M Mini, see <<How-to-use-UUU-on-Windows>>
