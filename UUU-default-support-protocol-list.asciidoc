@@ -82,16 +82,15 @@ See below for uboot requirement
        download -f <filename>
 ....
 
-
-Variable | Description
----------|------------
-`fastboot_dev`|fastboot flash device, support "mmc" and "sata"
-`fastboot_buffer`|fastboot download buffer adddress
-`fastboot_bytes`|fastboot download file size
-`emmc_dev`|eMMC device number
-`sd_dev`|sd slot device number
-`bootk` | general kernel boot commmand, "bootz" for arm32, "booti" for arm64
-
+.Table Fastboot environment
+|===
+| Variable | Description
+| `fastboot_dev` |   fastboot flash device, support mmc and sata
+| `fastboot_buffer`| fastboot download buffer adddress
+| `fastboot_bytes`|  fastboot download file size
+| `emmc_dev`|        eMMC device number
+| `sd_dev`|          sd slot device number
+|===
 
 ### FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
 
