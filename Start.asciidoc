@@ -12,6 +12,8 @@ include::Example[Example Usage]
 ## Sample scripts
 include::Sample-scripts[Sample scripts]
 
+## Supported protocol
+
 ## Build Steps
 ### windows
 - download visual studio 2017 community version (free)
@@ -28,8 +30,6 @@ include::Sample-scripts[Sample scripts]
 - sudo apt-get install libusb-1.0.0-dev libzip-dev libbz2-dev
 - cmake .
 - make
-
-## Firmware requirement
 
 ## FAQ
 include::FAQ[]
