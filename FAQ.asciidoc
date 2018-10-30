@@ -15,13 +15,14 @@
   Default all paths in script is related uuu scripts. if you want to use absolute path in scripts
 
   Add ">" in path like
-
-  ```>/home/xxx```
+....
+  >/home/xxx
+....
 
 * **Boot fail after burn > 4G Image**
   
   uboot need below patch
-
+....
       diff --git a/common/image-sparse.c b/common/image-sparse.c
       index ddf5772..86ff5a0 100644
       --- a/common/image-sparse.c
@@ -44,3 +45,4 @@
                       blkcnt = chunk_data_sz / info->blksz;
                       switch (chunk_header->chunk_type) {
                       case CHUNK_TYPE_RAW:
+....
