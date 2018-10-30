@@ -32,7 +32,7 @@
     uuu -b sd bootloader                             Write bootloader to sd card
     uuu -b sd_all bootloader rootfs.sdcard           Write rootfs to sd card
     uuu -b sd_all bootloader rootfs.sdcard.bz2/*     Decompress rootfs and write rootfs to sd card
-    uuu -b qspi qspi_bootloader                      write bootloader to sd
+    uuu -b qspi qspi_bootloader                      write bootloader to qspi
     uuu -b qspi qspi_bootloader m4image              write m4image to qpsi
  
 **Notes:**
