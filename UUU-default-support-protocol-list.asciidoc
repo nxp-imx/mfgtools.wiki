@@ -1,7 +1,7 @@
 UUU is scripted base multi protocol system. 
 
-# Build in config:
-
+Built in config:
+....
         Pctl     Chip            Vid     Pid     BcdVersion
         ==================================================
         SDPS:    MX8QXP          0x1fc9  0x012f  0x0002
@@ -23,46 +23,56 @@ UUU is scripted base multi protocol system.
         FBK:                     0x066f  0x9bff
         FB:                      0x0525  0xa4a5
         FB:                      0x18d1  0x0d02
+....
 
+### SDP:   i.MX6/7 ROM download protocol
 
-## SDP:   i.MX6/7 ROM download protocol
-
-### Supported command:
+#### Supported command:
  
-       # Run DCD from image with ivt header
-       dcd   -f  <filename>  
+Run DCD from image with ivt header
+....
+dcd   -f  <filename>
+....  
 
-       # write image to address.  
-       # ivt 0 means write to the address, which ivt pointer
-       write -f  <filename> [-addr 0x000000] [-ivt 0]
+write image to address.
+....
+write -f  <filename> [-addr 0x000000] [-ivt 0]
+....  
+ivt 0 means write to the address, which ivt pointer
 
-       # jump to image with ivt header
-       jump  -f  <filename> [-ivt 0]
+jump to image with ivt header
+....
+jump  -f  <filename> [-ivt 0]
+....
+      
+boot image, include (dcd, write and jump three commands)
+....
+boot  -f  <filename> [-nojump]
+....
 
-       # boot image, include (dcd, write and jump three commands)
-       boot  -f  <filename> [-nojump]
-
-## SDPU:  uboot implement simplified ROM SDP protocol
+### SDPU:  uboot implement simplified ROM SDP protocol
        
 Uboot implemented i.MX 6/7 ROM SDP protocol. The support command the same as SDP.
 
 See below for uboot requirement
-[uboot config](uboot-config-requirement)
+<<uboot config>>[uboot-config-requirement]
 
-## SDPS:  i.MX8QXP and i.MX8QM ROM download protocol
+### SDPS:  i.MX8QXP and i.MX8QM ROM download protocol
 
-       # send image by sdp command.
+send image by sdp command.
+....
        boot  -f  <filename> [-offset 0x0000]
+....
 
-## FB:    Android fastboot protocol
+### FB:    Android fastboot protocol
 
-refer [fastboot protocol](https://android.googlesource.com/platform/system/core/+/android-sdk-4.4.2_r1/fastboot/fastboot_protocol.txt)
+refer https://android.googlesource.com/platform/system/core/+/android-sdk-4.4.2_r1/fastboot/fastboot_protocol.txt[fast boot protocol]
 
 See below for uboot requirement
-[uboot config](uboot-config-requirement)
+<<uboot-config-requirement>>
 
-Support command:
-
+####Support command:
+....
        getvar
        ucmd <any uboot command>
        acmd <any never returned uboot command, like booti, reboot>
@@ -70,6 +80,8 @@ Support command:
        # partition "all" means whole device.
        flash [-raw2sparse] <partition> <filename>
        download -f <filename>
+....
+
 
 Variable | Description
 ---------|------------
@@ -81,10 +93,10 @@ Variable | Description
 `bootk` | general kernel boot commmand, "bootz" for arm32, "booti" for arm64
 
 
-## FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
+### FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
 
-Support command:
-
+#### Support command:
+....
      ucmd <any kernel command> and wait for command finish
      acmd <any kernel command> don't wait for command finish
      sync                      wait for acmd processs finish.
@@ -92,14 +104,16 @@ Support command:
                                T:<filename> means target board file.
                                T:- means copy data to target's stdio pipe.
                                copy image T:/root/image ;download image to path /root/image
-                               copy T:/root/image image ;upload /root/image to file image.
-     
+                               copy T:/root/image image ;upload /root/image to file image......     
+....
+
 Example for transfer big file
 
+....
       acmd tar -            ; run tar background and get data from stdio
       ucp rootfs.tar.gz T:- ; send to target stdio pipe
       sync                  ; wait for tar process exit.
-
+....
 
 Linux environment:
  
