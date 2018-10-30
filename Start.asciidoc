@@ -13,6 +13,21 @@ include::Example[Example Usage]
 include::Sample-scripts[Sample scripts]
 
 ## Build Steps
+### windows
+- download visual studio 2017 community version (free)
+- git clone https://github.com/NXPmicro/mfgtools.git
+- cd mfgtools
+- git submodule init
+- git submodule update
+- open msvs/uuu.sln by vs2017
+- click build
+
+### linux
+- git clone https://github.com/NXPmicro/mfgtools.git
+- cd mfgtools
+- sudo apt-get install libusb-1.0.0-dev libzip-dev libbz2-dev
+- cmake .
+- make
 
 ## Firmware requirement
 
