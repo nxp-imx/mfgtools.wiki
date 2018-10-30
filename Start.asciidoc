@@ -5,6 +5,7 @@ Frank Li <Frank.li@nxp.com>
 
 Introduction
 ------------
+include::Home[]
 
 ## Syntactic 
 include::cmdhelp[]
