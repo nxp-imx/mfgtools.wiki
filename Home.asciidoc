@@ -52,7 +52,7 @@ Burn release image into emmc
 uuu L4.9.123_2.3.0_8mm-ga.zip
 .... 
 
-More usage please refer <<Example>>
+More usage please refer link:Example[]
 
 === Typical Script
 
@@ -79,7 +79,7 @@ SDP: write -f u-boot.imx -ivt 0
 SDP: jump -f u-boot.imx -ivt 0
 ....
 
-more sample scripts see <<Sample-script>>
+more sample scripts see link:Sample-script[]
 
 The below table environment may be used when write uuu script
 
