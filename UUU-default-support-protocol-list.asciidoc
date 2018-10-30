@@ -82,7 +82,7 @@ refer https://android.googlesource.com/platform/system/core/+/android-sdk-4.4.2_
 See below for uboot requirement
 <<uboot-config-requirement>>
 
-####Support command:
+#### Support command:
 ....
 getvar
 ucmd <any uboot command>
@@ -91,6 +91,12 @@ acmd <any never returned uboot command, like booti, reboot>
 # partition "all" means whole device.
 flash [-raw2sparse] <partition> <filename>
 download -f <filename>
+....
+
+**Some Uboot command need long time to finish. Default FB timeout is 2s. You can use below method to change timeout value
+....
+# time out set to 10000ms
+FB[-t 10000]: ucmd <any uboot command>
 ....
 
 .Table Fastboot environment
