@@ -19,6 +19,9 @@ include::UUU-default-support-protocol-list[]
 
 include::migration-from-ucl2.xml-to-uuu-script[]
 
+## FAQ
+include::FAQ[]
+
 ## Build Steps
 ### windows
 - download visual studio 2017 community version (free)
@@ -36,8 +39,11 @@ include::migration-from-ucl2.xml-to-uuu-script[]
 - cmake .
 - make
 
-## FAQ
-include::FAQ[]
+## Uboot config requirement
+include::uboot-config-requirement[]
+
+## kernel config requirement
+include::FBK-kernel-config-requirement[]
 
 ## Release Notes
 include::Release-Notes[Release Notes]
