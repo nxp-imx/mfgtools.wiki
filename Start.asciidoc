@@ -14,6 +14,11 @@ include::Sample-scripts[Sample scripts]
 
 ## Supported protocol
 
+
+## Migration from mfgtool ucl2.xml
+
+include::migration-from-ucl2.xml-to-uuu-script[]
+
 ## Build Steps
 ### windows
 - download visual studio 2017 community version (free)
