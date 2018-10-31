@@ -66,7 +66,7 @@ boot  -f  <filename> [-nojump]
 Uboot implemented i.MX 6/7 ROM SDP protocol. The support command the same as SDP.
 
 See below for uboot requirement
-<<uboot config>>[uboot-config-requirement]
+link:uboot-config[uboot-config-requirement]
 
 === SDPS:  i.MX8QXP and i.MX8QM ROM download protocol
 
@@ -79,8 +79,7 @@ boot  -f  <filename> [-offset 0x0000]
 
 refer https://android.googlesource.com/platform/system/core/+/android-sdk-4.4.2_r1/fastboot/fastboot_protocol.txt[fast boot protocol]
 
-See below for uboot requirement
-<<uboot-config-requirement>>
+See below for link:uboot-config-requirement[uboot requirement ]
 
 ==== Support command:
 ....
@@ -115,7 +114,7 @@ FB[-t 10000]: ucmd <any uboot command>
 ....
 ucmd <any kernel command> and wait for command finish
 acmd <any kernel command> don't wait for command finish
-sync                      wait for acmd processs finish.
+sync                      wait for acmlid processs finish.
 ucp <soure> <destinate>   copy file from/to target
                           T:<filename> means target board file.
                           T:- means copy data to target's stdio pipe.
