@@ -4,7 +4,7 @@ UUU is Freescale/NXP I.MX Chip image deploy tools.
 
 With the time, the need for an update utility portable to Linux and Windows increased. UUU have the same usage on both Windows and Linux. It means the same script works on both OS.
 
-UUU is command line tools. look like
+UUU is **command line tools**. look like
 ....
 uuu (universal update utility) for nxp imx chips -- libuuu-1.0.1-gffd9837
 
