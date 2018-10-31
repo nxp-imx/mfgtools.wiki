@@ -19,6 +19,24 @@
   >/home/xxx
 ....
 
+* **How to get file in zip without decompress**
+
+    there are file name uuu.auto in A.zip file. 
+   
+    A.zip/uuu.auto
+
+    for example: 
+
+    uuu A.zip/uuu.auto
+
+* **How to send out uncompress bz2**
+
+    Added /* after bz2 file
+
+    for example
+
+    uuu -b emmc_all <bootloader> sdcard.bz2/*
+ 
 * **Boot fail after burn > 4G Image**
   
   uboot need below patch
