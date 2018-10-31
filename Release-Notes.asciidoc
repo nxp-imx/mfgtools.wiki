@@ -37,3 +37,4 @@
 
 === Known issue
 * some old i.MX8MM board HID can't work in linux system.  Need apply ROM patch to fix. Please contact FAE. 
+* QXP/QM NAND image can't download by UUU because alignment requirement is difference
