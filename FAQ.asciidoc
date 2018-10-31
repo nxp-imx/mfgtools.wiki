@@ -21,7 +21,7 @@
 
 * **How to get file in zip without decompress**
 
-    there are file name uuu.auto in A.zip file. 
+    Assume there are file name uuu.auto in A.zip file. 
    
     A.zip/uuu.auto
 
