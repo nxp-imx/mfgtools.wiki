@@ -16,6 +16,8 @@ UUU is command line tools. look like
 
 UUU design as common library and UI. So user can easily integrate into their tools with uuu library. UUU also easy run in any scripts. 
 
+https://github.com/NXPmicro/mfgtools/releases[PDF] of wiki content also is available at release page. 
+
 === Running environment
 
 * Windows 10, 64bit, early version need install https://go.microsoft.com/fwlink/?LinkId=746572[vs2017 redistribute package]
