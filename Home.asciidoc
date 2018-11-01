@@ -54,6 +54,8 @@ Burn release image into emmc
 uuu L4.9.123_2.3.0_8mm-ga.zip
 .... 
 
+**Note: some release combine multi board into one zip package, you need use uuu release.zip/uuu.auto-<boardname>**
+
 More usage please refer link:Example[]
 
 === Typical Script
