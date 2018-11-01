@@ -51,6 +51,7 @@ About uboot SDP enable:
 
 
 Additional environment need be define
+
 .Table uuu environment
 |===
 | Variable |  Usage |Description
