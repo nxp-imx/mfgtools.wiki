@@ -48,3 +48,21 @@ About uboot SDP enable:
      9764fb2 MLK-18707-2 iMX8M enable fastboot as default
      db9a634 MLK-18862 imx8mm uuu can write emmc by fastboot
 ....
+
+
+Additional environment need be define
+.Table uuu environment
+|===
+| Variable |  Usage |Description
+| `emmc_dev`| emmc burn |                eMMC device number
+| `sd_dev`|  burn sd|                    sd slot device number
+| `kboot` |  boot kernel\burn nand|      kernel boot command, it is booti for arm64, bootz for arm32
+| `weim_uboot` | burn weim nor |    uboot burn to position of weim nor
+| `weim_base` |  burn weim nor |    weim base address
+| `mtdparts` |   burn nand |     NAND flash partition configuration, such as
+"mtdparts=8000000.nor:1m(boot),-(rootfs)\\;gpmi-nand:64m(nandboot),16m(nandkernel),16m(nanddtb),16m(nandtee),-(nandrootfs) "
+| `spi_bus` |   burn spi (not qspi\fspi) |     spi nor flash bus number
+| `spi_uboot` | burn spi (not qspi\fspi) |     spi nor flash uboot offset
+
+|===
+
