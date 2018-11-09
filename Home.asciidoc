@@ -23,7 +23,7 @@ https://github.com/NXPmicro/mfgtools/releases[PDF] of wiki content also is avail
 * Windows 10, 64bit, early version need install https://go.microsoft.com/fwlink/?LinkId=746572[vs2017 redistribute package]
 * Ubuntu 16.14 or above, 64bit
 
-*Windows 7 user need install winusb driver. A application can do that. https://zadig.akeo.ie/[]*
+*Windows 7 user please read link:WIN7-User-Guide[]*
 
 === Typical Usage
 
