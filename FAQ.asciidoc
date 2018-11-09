@@ -1,6 +1,7 @@
 * **Win7 can't found driver**
   
-  Need install winusb driver, you can use https://zadig.akeo.ie/ to install winusb driver
+Need install winusb driver, you can use https://zadig.akeo.ie/ to install winusb driver
+see page link:WIN7-User-Guide[]
 
 * **Linux: Open device failure**
 
@@ -18,6 +19,10 @@
 ....
   >/home/xxx
 ....
+
+* **uuu exit silence or report missed dll**
+
+Please upgrade to 1.2.x
 
 * **How to get file in zip without decompress**
 
