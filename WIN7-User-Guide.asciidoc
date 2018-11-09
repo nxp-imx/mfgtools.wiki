@@ -29,7 +29,7 @@ you can try download zadig from https://zadig.akeo.ie/
 
 Choose **USB download device** and click install.
 
-image::images\zadig.png[zadig]
+image::images/zadig.png[zadig]
 
 If you already apply patch and still see WCID is red "x", please submit issue. 
 
