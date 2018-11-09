@@ -13,18 +13,23 @@ Some windows update also included updated .inf file. You can try run uuu to see 
 
 image::images/install.png[install.png]
 
-- above screen show install success
+- The below screen show install success
 
 image::images/wcid_success.png[]
 
-**Notes:** 4.9.123 8MM GA and 4.14 beta release missed a patch. Please apply below patch in uboot
+
+**Notes:** 
+
+4.9.123 8MM GA and 4.14 beta release missed a patch. Please apply below link:images/0001-MLK-20305-usb-gadget-fastboot-fix-GUID-data-length-e.patch[patch] in uboot
 
 === Use zadig to install winusb driver
 
 If still fail install winusb driver you can try below method.
 you can try download zadig from https://zadig.akeo.ie/
 
-Choose USB download device and click install. 
+Choose **USB download device** and click install.
+
+image::Images\zadig.png[zadig]
 
 If you already apply patch and still see WCID is red "x", please submit issue. 
 
