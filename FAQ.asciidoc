@@ -46,6 +46,7 @@
 * **Boot fail after burn > 4G Image**
   
   uboot need below patch
+
 ....
       diff --git a/common/image-sparse.c b/common/image-sparse.c
       index ddf5772..86ff5a0 100644
@@ -70,6 +71,8 @@
                       switch (chunk_header->chunk_type) {
                       case CHUNK_TYPE_RAW:
 ....
+
+
 
 * **WCID failure load**
 
