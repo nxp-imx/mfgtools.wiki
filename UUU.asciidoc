@@ -20,6 +20,9 @@ include::UUU-default-support-protocol-list[]
 == Migration from mfgtool ucl2.xml
 include::migration-from-ucl2.xml-to-uuu-script[]
 
+== Win 7 User Guide
+include::WIN7-User-Guide[]
+
 == FAQ
 include::FAQ[]
 
