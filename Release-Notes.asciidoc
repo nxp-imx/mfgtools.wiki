@@ -1,4 +1,17 @@
 === 1.2.TBD (Next)
+==== New features
+ * Auto parameter complete support 
+ * Add option -udev to help create udev rule to avoid use sudo
+ * Remove VT color at win7
+ * fail back to verbose mode at win7
+ * enable uboot shell mode
+ * just print help when run uuu
+ * Added blog command to fetch message from uboot boot log
+
+==== Bug fixes
+ * Fixed uuu "fb[-t 1000]:" ucmd wait forever problem
+ * Fixed missed sdpu: done at spl built in script
+ * Fixed show nothing when wait for usb connection
 
 === 1.2.0
 ==== New features
