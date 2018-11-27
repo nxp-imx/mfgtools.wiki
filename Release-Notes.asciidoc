@@ -7,6 +7,7 @@
  * enable uboot shell mode
  * just print help when run uuu
  * Added blog command to fetch message from uboot boot log
+ * support file path include space. need add "" at file path 
 
 ==== Bug fixes
  * Fixed uuu "fb[-t 1000]:" ucmd wait forever problem
