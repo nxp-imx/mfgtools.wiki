@@ -1,5 +1,6 @@
-
 === 1.2.TBD (Next)
+
+=== 1.2.0
 ==== New features
  * Support decompress bz2 file,  sdcard.bz2/* means decompress it.
  * Support enter shell after run script
