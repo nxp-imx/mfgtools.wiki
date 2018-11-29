@@ -20,7 +20,7 @@ https://github.com/NXPmicro/mfgtools/releases[PDF] of wiki content also is avail
 
 === Running environment
 
-* Windows 10, 64bit, early version need install https://go.microsoft.com/fwlink/?LinkId=746572[vs2017 redistribute package]
+* Windows 10, 64bit, early version(below 1.2.0) need install https://go.microsoft.com/fwlink/?LinkId=746572[vs2017 redistribute package]
 * Ubuntu 16.14 or above, 64bit
 
 *Windows 7 user please read link:WIN7-User-Guide[]*
@@ -120,6 +120,27 @@ The BSD licensed prebuilt Windows binary version of uuu is statically linked wit
 |===
 
 (1) prefer enable fastboot. If ROM HID support write additional image to DDR place, you can write kernel\dtb\initramfs to ddr before jump to uboot. Enable fastboot give more flexibility to change kernel command line.   
+
+=== Setup auto parameter complete
+
+==== windows
+Just power shell support customized auto complete
+
+Powershell: Enjoy auto [tab] command complete by run below command or put into Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
+....
+   Register-ArgumentCompleter -CommandName uuu -ScriptBlock {param($commandName,$parameterName,$wordToComplete,$commandAst,$fakeBoundParameter); C:\Users\nxa23210\uuu\uuu\x64\Release\lib\uuu.exe -autocomplete $parameterName }
+....
+
+==== linux
+Enjoy auto [tab] command complete by put below script into /etc/bash_completion.d/uuu
+
+....
+  _uuu_autocomplete()
+  {
+       COMPREPLY=($(/home/lizhi/source/mfgtools/uuu/uuu $1 $2 $3))
+  }
+  complete -o nospace -F _uuu_autocomplete  uuu
+....
 
 === L4.9.123_2.3.0_8MM GA
 
