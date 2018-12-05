@@ -136,3 +136,14 @@ Each command in separate process so environment can not be affect next command. 
 ....
 FBK: ucmd source /tmp/mtd.sh; flash_erase /dev/mtd${nandrootfs} 0 0
 ....
+
+=== Common command for all protocol
+
+.Table Common command for all protocol
+|===
+| Command | Description
+| Done |  last command for finish whole flow.
+| Delay | Busy wait for millisecond 
+| SH/SHELL |  run external command
+| < |  stdout as command, such as "< echo ucmd print", which generally used for burn serial number 
+|===
