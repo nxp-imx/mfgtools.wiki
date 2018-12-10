@@ -28,9 +28,9 @@ Built in config:
 .Table UUU Protocol to USB lower level Map
 |===
 | UUU Protocol | USB Low level transfer
-| SDP |   HID
-| SDPU | HID
-| SDPS |  HID
+| SDP |   HID  i.MX6/7, i.MX8 MM, i.MX8M
+| SDPU |  HID  uboot implement of SDP, SPL download uboot
+| SDPS |  HID  i.MX8QXP i.MX8QM
 | FB |  winusb (windows), raw transfer by libusb
 | FBK | winusb (windows), raw transfer by libusb
 |===
