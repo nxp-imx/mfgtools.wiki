@@ -14,6 +14,7 @@
  * Fixed uuu "fb[-t 1000]:" ucmd wait forever problem
  * Fixed missed sdpu: done at spl built in script
  * Fixed show nothing when wait for usb connection
+ * Fixed random claim interface failure at windows platform
 
 === 1.2.0
 ==== New features
