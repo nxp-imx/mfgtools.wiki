@@ -1,6 +1,6 @@
 [[Home]]
 
-[Download the latest](https://github.com/NXPmicro/mfgtools/releases)
+[Download the latest stable](https://github.com/NXPmicro/mfgtools/releases/tag/uuu_1.2.0)
 
 [[Release-Notes]]
 
