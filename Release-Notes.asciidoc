@@ -3,18 +3,21 @@
  * Auto parameter complete support 
  * Add option -udev to help create udev rule to avoid use sudo
  * Remove VT color at win7
- * fail back to verbose mode at win7
- * enable uboot shell mode
- * just print help when run uuu
+ * Fail back to verbose mode at win7
+ * Enable uboot shell mode
+ * Just print help when run uuu
  * Added blog command to fetch message from uboot boot log
- * support file path include space. need add "" at file path
- * windows version built-in libusb
+ * Support file path include space. need add "" at file path
+ * Windows version built-in libusb
+ * New SDPV support to support -skipsql for uboot, which support auto scan uboot position.
 
 ==== Bug fixes
  * Fixed uuu "fb[-t 1000]:" ucmd wait forever problem
  * Fixed missed sdpu: done at spl built in script
  * Fixed show nothing when wait for usb connection
  * Fixed random claim interface failure at windows platform
+ * Fixed random crash when multi-device download at windows platform
+ * Fixed memory leak. 
 
 === 1.2.0
 ==== New features
