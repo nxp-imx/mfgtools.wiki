@@ -18,6 +18,8 @@
  * Fixed random claim interface failure at windows platform
  * Fixed random crash when multi-device download at windows platform
  * Fixed memory leak. 
+ * Fixed #79 file all zero when ucp from target to host
+ * Fixed crash when done is not last cmd
 
 === 1.2.0
 ==== New features
