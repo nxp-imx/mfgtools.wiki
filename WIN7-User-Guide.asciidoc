@@ -33,6 +33,11 @@ image::images/zadig.png[zadig]
 
 If you already apply patch and still see WCID is red "x", please submit issue. 
 
+**Notes:**
+
+"SE Blank xx" is ROM HID device. PLEASE DON'T CHOOSE IT TO WINUSB. libusb can work well with HID device. 
+Only "Usb download device" need check  
+
   
 
 
