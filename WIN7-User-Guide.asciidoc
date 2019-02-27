@@ -24,6 +24,8 @@ image::images/wcid_success.png[]
 
 === Use zadig to install winusb driver
 
+Please make sure you success download uboot and uboot auto launch fastboot command. windows find **Usb download device**, NOT **SE Blank**
+
 If still fail install winusb driver you can try below method.
 you can try download zadig from https://zadig.akeo.ie/
 
