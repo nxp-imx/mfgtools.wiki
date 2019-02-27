@@ -10,6 +10,7 @@
  * Support file path include space. need add "" at file path
  * Windows version built-in libusb
  * New SDPV support to support -skipsql for uboot, which support auto scan uboot position.
+ * Only show help info when run uuu without any argument and don't auto search auto.uuu in current directory. 
 
 ==== Bug fixes
  * Fixed uuu "fb[-t 1000]:" ucmd wait forever problem
