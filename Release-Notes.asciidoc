@@ -5,12 +5,11 @@
  * Remove VT color at win7
  * Fail back to verbose mode at win7
  * Enable uboot shell mode
- * Just print help when run uuu
+ * Just print help when run uuu and doesn't scan auto.uuu in current directory.
  * Added blog command to fetch message from uboot boot log
  * Support file path include space. need add "" at file path
  * Windows version built-in libusb
  * New SDPV support to support -skipsql for uboot, which support auto scan uboot position.
- * Only show help info when run uuu without any argument and don't auto search auto.uuu in current directory. 
 
 ==== Bug fixes
  * Fixed uuu "fb[-t 1000]:" ucmd wait forever problem
