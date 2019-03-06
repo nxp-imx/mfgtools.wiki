@@ -62,6 +62,12 @@ boot image, include (dcd, write and jump three commands)
 boot  -f  <filename> [-nojump]
 ....
 
+==== HAB closed chip support
+
+For the i.MX devices which don’t support skip dcd command(i.MX6DQ and i.MX6Sololite), we need to clear the DCD address before signing the u-boot image, and need to set it again after signing the u-boot image, also we also need to sign the DCD.
+
+For the i.MX devices which support skip dcd command, we need to directly sign the u-boot image and DCD.
+
 === SDPU\SDPV:  uboot implement simplified ROM SDP protocol
        
 Uboot implemented i.MX 6/7 ROM SDP protocol. The support command the same as SDP.
