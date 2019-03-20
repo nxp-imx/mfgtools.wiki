@@ -180,7 +180,7 @@ FBK: ucmd umount /mnt/fat
 FBK: ucmd mmc=`cat /tmp/mmcdev`; mkfs.ext3 -F -E nodiscard /dev/mmcblk${mmc}p2
 FBK: ucmd mkdir -p /mnt/ext3
 FBK: ucmd mmc=`cat /tmp/mmcdev`; mount /dev/mmcblk${mmc}p2 /mnt/ext3
-FBK: acmd tar -jxv -C /mnt/ext3
+FBK: acmd export EXTRACT_UNSAFE_SYMLINKS=1; tar -jx -C /mnt/ext3
 FBK: ucp  _rootfs.tar.bz2 t:-
 FBK: Sync
 FBK: ucmd umount /mnt/ext3
