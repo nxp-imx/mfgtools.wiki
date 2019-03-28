@@ -1,4 +1,4 @@
-=== 1.2.TBD (Next)
+=== 1.2.91
 ==== New features
  * Auto parameter complete support 
  * Add option -udev to help create udev rule to avoid use sudo
