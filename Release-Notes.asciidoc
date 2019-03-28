@@ -1,3 +1,7 @@
+=== 1.2.NEXT
+==== New features
+ * Support i.MX28 
+
 === 1.2.91
 ==== New features
  * Auto parameter complete support 
