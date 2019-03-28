@@ -1,6 +1,8 @@
 === 1.2.NEXT
 ==== New features
- * Support i.MX28 
+ * Support i.MX28
+ * Add Read\write a memory address for i.MX6/i.MX7
+ * built-in script emmc support burn difference files 
 
 === 1.2.91
 ==== New features
