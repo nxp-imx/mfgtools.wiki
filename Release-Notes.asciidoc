@@ -2,7 +2,10 @@
 ==== New features
  * Support i.MX28
  * Add Read\write a memory address for i.MX6/i.MX7
- * built-in script emmc support burn difference files 
+ * built-in script emmc support burn difference files
+==== Bug fixes
+ * fix crash when console width between 47 to 54
+ * fix crash when use ssh <host> uuu
 
 === 1.2.91
 ==== New features
