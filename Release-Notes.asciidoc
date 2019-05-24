@@ -3,6 +3,7 @@
  * Support i.MX28
  * Add Read\write a memory address for i.MX6/i.MX7
  * built-in script emmc support burn difference files
+ * Support i.MX815
 
 ==== Bug fixes
  * fix crash when console width between 47 to 54
