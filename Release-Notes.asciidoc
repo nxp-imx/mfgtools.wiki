@@ -8,6 +8,7 @@
 ==== Bug fixes
  * fix crash when console width between 47 to 54
  * fix crash when use ssh <host> uuu
+ * fix wrong data by decompress sdcard.bz2/* if enable -O2 build option
 
 === 1.2.91
 ==== New features
