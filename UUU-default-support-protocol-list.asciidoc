@@ -62,11 +62,82 @@ boot image, include (dcd, write and jump three commands)
 boot  -f  <filename> [-nojump]
 ....
 
-==== HAB closed chip support
+=== HABv4 closed chip support
 
-For the i.MX devices which don’t support skip dcd command(i.MX6DQ and i.MX6Sololite), we need to clear the DCD address before signing the u-boot image, and need to set it again after signing the u-boot image, also we also need to sign the DCD.
+For boot images not including a DCD table the same image used for SDCard/eMMC
+boot can be used with UUU tool.
 
-For the i.MX devices which support skip dcd command, we need to directly sign the u-boot image and DCD.
+For boot images including a DCD table, the DCD is loaded in OCRAM and must be
+properly signed.
+
+Since U-Boot v2017.01 a build log containing the U-Boot and DCD addresses and
+lengths is available just after building U-Boot:
+
+....
+$ cat u-boot-dtb.imx.log
+  Image Type: Freescale IMX Boot Image
+  Image Ver: 2 (i.MX53/6/7 compatible)
+  Mode: DCD
+  Data Size: 602112 Bytes = 588.00 KiB = 0.57 MiB
+  Load Address: 877ff420
+  Entry Point: 87800000
+  HAB Blocks: 877ff400 00000000 0008ec00
+  DCD Blocks: 00910000 0000002c 000001c4
+....
+
+Users can copy the information above to create their CSF Authenticate Data
+command:
+
+....
+Block = 0x877ff400 0x00000000 0x0006DC00 "u-boot-dtb.imx", \
+        0x00910000 0x0000002c 0x000001c4 "u-boot-dtb.imx"
+....
+
+Alternatively users can also extract the DCD length from the DCD table header:
+
+....
+$ od -x -j 0x2c -N 4 --endian=big u-boot-dtb.imx
+  0000054 d201 c440
+  0000060
+  DCD Header: 0xd2, DCD Length: 0x01c4, DCD Version: 0x40
+....
+
+For the i.MX devices not supporting the skip DCD command (i.MX6Dual/Quad and
+i.MX6Sololite) the pointer to the DCD table is cleared in the IVT in order to
+prevent the HAB library from processing the DCD table again during the
+authentication process. There is no need to re-initialize memory when it
+already contains valid data.
+
+Since the IVT is modified when downloading to the target the binary must be
+signed with a cleared DCD pointer. However, the binary must be provided with a
+valid DCD pointer to allow the UUU tool to locate the DCD table.
+
+The following script can be used to used to handle the DCD pointer:
+....
+#!/bin/bash
+# DCD address must be cleared for signature, as UUU will clear it.
+if [ "$1" == "clear_dcd_addr" ]; then
+  # store the DCD address
+  dd if=$2 of=dcd_addr.bin bs=1 count=4 skip=12
+  # generate a NULL address for the DCD
+  dd if=/dev/zero of=zero.bin bs=1 count=4
+  # replace the DCD address with the NULL address
+  dd if=zero.bin of=$2 seek=12 bs=1 conv=notrunc
+fi
+# DCD address must be set for mfgtool to localize the DCD table.
+if [ "$1" == "set_dcd_addr" ]; then
+  # restore the DCD address with the original address dd
+  if=dcd_addr.bin of=$2 seek=12 bs=1 conv=notrunc
+  rm zero.bin
+fi
+....
+
+The steps below can be used as an example:
+....
+$ ./mod_4_mfgtool.sh clear_dcd_addr u-boot-dtb.imx
+$ ./cst --i u-boot-csf.txt --o u-boot-csf.bin
+$ ./mod_4_mfgtool.sh set_dcd_addr u-boot-dtb.imx
+....
 
 === SDPU\SDPV:  uboot implement simplified ROM SDP protocol
        
