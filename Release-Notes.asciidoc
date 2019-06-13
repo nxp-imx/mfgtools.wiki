@@ -1,3 +1,9 @@
+=== 1.2.TBD
+==== New features
+
+==== Bug fixes
+ * Fix SPL download uboot failure if uboot size > 2M
+
 === 1.2.135
 ==== New features
  * Support i.MX28
