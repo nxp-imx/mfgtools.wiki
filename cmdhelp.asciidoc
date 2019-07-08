@@ -96,3 +96,5 @@ uuu -bshow <emmc|emmc_all|qspi|sd|sd_all|spl>
  SDP: write -f fsl-image-mfgtool-initramfs-imx_mfgtools.cpio.gz.u-boot -addr 0x                            83800000
  SDP: jump -f u-boot-dtb.imx -iv
 ....
+
+Notes:  Some board supports super speed (USB3.0). USB 3.0 port path is difference USB 2.0. If use -m to filter port, you need add USB 3.0 port number otherwise fastboot will not be detected.  
