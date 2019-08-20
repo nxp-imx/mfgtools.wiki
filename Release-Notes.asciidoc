@@ -5,10 +5,13 @@
  * Add NAND built in script to burn boot loader into nand flash, which need uboot support nandbcb command
  * Add --skipfhdr option to skip flexspi header
  * Can use SD card uboot for flexspi, which need uboot support qspihdr command
- * Add timestamp info for each command. (-v show how many time is consumed for each command). 
+ * Add timestamp info for each command. (-v show how many time is consumed for each command).
+ * Add tar.bz2 support.(experimental).  
 
 ==== Bug fixes
  * Fix SPL download uboot failure if uboot size > 2M
+ * Upgrade libusb to 1.0.23-rc3 to resolve some windows compatibility problem. such as exit if not usb port under virtual root hub. 
+ * Fix bz2 decompress problem if bz2 created by bzip2 instead of pbzip2.
  
 === 1.2.135
 ==== New features
