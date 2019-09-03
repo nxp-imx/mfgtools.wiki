@@ -8,6 +8,8 @@
  * Add timestamp info for each command. (-v show how many time is consumed for each command).
  * Add tar.bz2 support.(experimental).  
  * Add tar.gz support. (experimental).
+ * Add http download. (experimental).
+ * Auto append /* for bz2 file when use built-in script.
 
 ==== Bug fixes
  * Fix SPL download uboot failure if uboot size > 2M
