@@ -10,6 +10,7 @@
  * Add tar.gz support. (experimental).
  * Add http download. (experimental).
  * Auto append /* for bz2 file when use built-in script.
+ * Add -lsusb option to list all connected known devices to help find usb path when do multi boards support
 
 ==== Bug fixes
  * Fix SPL download uboot failure if uboot size > 2M
