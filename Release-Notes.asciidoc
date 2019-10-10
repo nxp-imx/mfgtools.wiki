@@ -1,3 +1,11 @@
+=== 1.3.TBD
+==== New features
+ * Support simple https. (experimental).
+ * -b option support script file
+
+==== Bug fixes
+ * fixed #136 fix decompress failure if use uncompressed method in zip file.
+
 === 1.3.82
 ==== New features
  * add dry-run option to check if all files exist at script
