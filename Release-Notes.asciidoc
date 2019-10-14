@@ -5,6 +5,7 @@
 
 ==== Bug fixes
  * fixed #136 fix decompress failure if use uncompressed method in zip file.
+ * fixed something wait forever when download bz2 from http
 
 === 1.3.82
 ==== New features
