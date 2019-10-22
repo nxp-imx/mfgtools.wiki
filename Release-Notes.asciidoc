@@ -2,6 +2,7 @@
 ==== New features
  * Support simple https. (experimental).
  * -b option support script file
+ * support >=4G zip file
 
 ==== Bug fixes
  * fixed #136 fix decompress failure if use uncompressed method in zip file.
