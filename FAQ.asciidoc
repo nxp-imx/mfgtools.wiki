@@ -125,3 +125,11 @@ index ae8fe80..cd46ca4 100644
  
  	id = usb_string_id(c->cdev);
 ....
+
+* **out of memory at 64bit system**
+
+If use bz2 or zip file, it is possible out of memory.
+Please increase swap partition size in linux.
+increase virtual memory size in windows.
+
+ 
