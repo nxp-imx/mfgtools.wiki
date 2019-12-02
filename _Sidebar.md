@@ -1,6 +1,6 @@
 [[Home]]
 
-[Download the latest stable](https://github.com/NXPmicro/mfgtools/releases/tag/uuu_1.3.102) ![GitHub All Releases](https://img.shields.io/github/downloads/NXPmicro/mfgtools/total.svg)
+[Download the latest stable](https://github.com/NXPmicro/mfgtools/releases/latest) ![GitHub All Releases](https://img.shields.io/github/downloads/NXPmicro/mfgtools/total.svg)
 
 [[Release-Notes]]
 
