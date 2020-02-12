@@ -1,6 +1,18 @@
-=== 1.3.TBD
+=== 1.3.130
 ==== New features
  * Add android fastboot continue command
+ * Add i.MX8DXL support
+ * Add i.MX865 support
+ * build in script sd, support burn difference uboot
+ * Add option -pp to set pool time
+ * sdp: bootcmd: add support for --dcdaddr
+ * change the default nandbcb command from update to init
+
+==== Bug fixes
+ * fix one line miss when exit uuu
+ * fix show 99% when use bz2 file
+ * fix miss ucmd at nand built-in script
+ * fix show time wrong, use system time instead of tick as timesample
 
 === 1.3.102
 ==== New features
