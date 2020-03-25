@@ -4,7 +4,6 @@ UUU works for both Linux and Windows distributions. This page describes the step
 
 To use UUU on windows the following files are required.
 
-* `libusb-1.0.dll`
 * `uuu.exe`
 
 The files can be downloaded from the [GitHub's Release tab](https://github.com/NXPmicro/mfgtools/releases)
@@ -13,9 +12,8 @@ The files can be downloaded from the [GitHub's Release tab](https://github.com/N
 
 The list of dependencies to use UUU on Windows are listed below.
 
-1. `libusb-1.0.dll`
-2. (optional) A serial console emulator (such as [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [TeraTerm](https://osdn.net/projects/ttssh2/releases/))
-3. (optional) The USB to serial converter driver (see [[How-to-install-USB-to-serial-driver-on-Windows]] for detail)
+1. (optional) A serial console emulator (such as [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [TeraTerm](https://osdn.net/projects/ttssh2/releases/))
+2. (optional) The USB to serial converter driver (see [[How-to-install-USB-to-serial-driver-on-Windows]] for detail)
 
 ## Using UUU for i.MX8MM boards
 
