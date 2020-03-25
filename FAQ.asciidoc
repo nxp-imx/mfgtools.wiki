@@ -132,4 +132,9 @@ If use bz2 or zip file, it is possible out of memory.
 Please increase swap partition size in linux.
 increase virtual memory size in windows.
 
- 
+* **How to use uuu in virtual machine**
+1. Map HID device into virtual machine
+[[images/uuu1.png]]
+2. Map fastboot device into virtual machine after uboot boot
+[[images/uuu2.png]] 
+3. You can use uuu burn image in virtual machine
