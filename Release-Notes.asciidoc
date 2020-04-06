@@ -1,3 +1,13 @@
+=== 1.3.154
+==== new features
+ * ffu image basic support
+ * add boundary device VID/PID
+ * Added basic fastboot logical partition support
+
+==== Bug fixes
+ * fastboot: fix oem command separator
+ * Fix crash when download bz2 file
+
 === 1.3.134
 ==== Bug fixes
  * fix qm\qxp download failure if use spl image
