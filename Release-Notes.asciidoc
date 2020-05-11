@@ -1,5 +1,14 @@
 === 1.3.154
 ==== new features
+ * Added Boundary Devices fastboot IDs
+
+==== Bug fixes
+ * Workaround problem: some data pattern cause timeout at dell docker hub.
+ * update 7D free memory address, errata e11166 https://www.nxp.com/docs/en/errata/IMX7DS_3N09P.pdf
+ * Fix can't build from source tarball.
+
+=== 1.3.154
+==== new features
  * ffu image basic support
  * add boundary device VID/PID
  * Added basic fastboot logical partition support
