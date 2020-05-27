@@ -143,3 +143,13 @@ image::images/uuu1.png[]
 image::images/uuu2.png[] 
 
 3. You can use uuu burn image in virtual machine
+
+* **How to use uuu in docker**
+
+libusb need udev event to get new devices appeared.
+
+Added option
+
+--net=host -v /run/udev/control:/run/udev/control
+
+https://stackoverflow.com/questions/49687378/how-to-get-hosts-udev-events-from-a-docker-container
