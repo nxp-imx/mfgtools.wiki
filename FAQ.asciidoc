@@ -132,19 +132,6 @@ If use bz2 or zip file, it is possible out of memory.
 Please increase swap partition size in linux.
 increase virtual memory size in windows.
 
-* **How to use uuu in virtual machine**
-
-.. Map HID device into virtual machine
-
-image::images/uuu1.png[]
-
-.. Map fastboot device into virtual machine after uboot boot
-
-image::images/uuu2.png[] 
-
-.. You can use uuu burn image in virtual machine
-
-
 * **How to use uuu in docker**
 
 libusb need udev event to get new devices appeared.
@@ -154,3 +141,15 @@ Added option
 docker run --net=host -v /run/udev/control:/run/udev/control
 
 https://stackoverflow.com/questions/49687378/how-to-get-hosts-udev-events-from-a-docker-container
+
+* **How to use uuu in virtual machine**
+
+- Map HID device into virtual machine
+image::images/uuu1.png[]
+
+- Map fastboot device into virtual machine after uboot boot
+image::images/uuu2.png[] 
+
+- You can use uuu burn image in virtual machine
+
+
