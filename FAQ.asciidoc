@@ -134,18 +134,18 @@ increase virtual memory size in windows.
 
 * **How to use uuu in virtual machine**
 
-. Map HID device into virtual machine
+- Map HID device into virtual machine
 
 image::images/uuu1.png[]
 
-. Map fastboot device into virtual machine after uboot boot
+- Map fastboot device into virtual machine after uboot boot
 
 image::images/uuu2.png[] 
 
-. You can use uuu burn image in virtual machine
+- You can use uuu burn image in virtual machine
 
 
-* **How to use uuu in docker**
+*  **How to use uuu in docker**
 
 libusb need udev event to get new devices appeared.
 
