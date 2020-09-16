@@ -188,7 +188,7 @@ FB[-t 10000]: ucmd <any uboot command>
 | `sd_dev`|          sd slot device number
 |===
 
-=== FBK:   Android fastboot protocol, implement at initramfs. See project imx-uuu  
+=== FBK:   Android fastboot protocol, implement at initramfs. See project https://github.com/NXPmicro/imx-uuc[imx-uuc]  
 
 ==== Support command:
 ....
