@@ -75,7 +75,7 @@ Extended environment for fastboot
 
     uuu FB: flash -raw2sparse all <image file>
 
-=== transfer file between board and pc
+=== Talk with linux kenrel, transfer file between board and pc
 
     on board, run \linuxrc&
     on pc,    uuu fbk:ucp file t:\file
