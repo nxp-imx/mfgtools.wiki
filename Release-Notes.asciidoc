@@ -1,8 +1,20 @@
+=== 1.4.138
+==== New features
+ * Add help option -IgSerNum to set windows registry to ignore serial number above too much entry in register when burn many boards.
+ * Add snap support
+ * Add 8ulp support
+ * Deploy mac image
+
+==== Bug fixes
+ * return out of memory when allocate failure
+ * -bshow don't show uuu version information and recover cursor ESC
+
 === 1.4.72
+==== New features
  * http\https add port support at url
  * improve progress show when burn android sparse image
 
-=== Bug fixes
+==== Bug fixes
  * Fix the dead loop when flash specific android super.img. There are bug when split big super.img into small sparse file running time. The bug trigger if split point at whole sparse chuck. 
 
 === 1.4.43
