@@ -1,4 +1,4 @@
-=== 1.4.138
+=== 1.4.139
 ==== New features
  * Add help option -IgSerNum to set windows registry to ignore serial number above too much entry in register when burn many boards.
  * Add snap support
@@ -6,6 +6,7 @@
  * Deploy mac image
 
 ==== Bug fixes
+ * Fixed missed last chunk when meet specific android sparse file
  * return out of memory when allocate failure
  * -bshow don't show uuu version information and recover cursor ESC
 
