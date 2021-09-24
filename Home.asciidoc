@@ -51,7 +51,12 @@ uuu -b emmc_all bootloader rootfs.sdcard
 
 Decompress rootfs image and burn into emmc (since 1.1.87)
 ....
-uuu -b emmc_all bootloader rootfs.sdcard.bz2/*
+uuu -b emmc_all bootloader rootfs.sdcard.bz2
+....
+
+Decompress rootfs image and burn into emmc without bootloader (since 1.4.146)
+....
+uuu -b emmc_all rootfs.wic.bz2
 ....
 
 **Notes: bootloader means bootable image, which included ROM required header. for imx6/7, it should be uboot.imx generally. for imx8qxp\imx8qm\imx8mm\im8mq, it is flash.bin. **
