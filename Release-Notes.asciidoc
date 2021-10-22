@@ -1,3 +1,16 @@
+=== 1.4.165
+==== New features
+ * Burn wic file(after 2021 Q4 yocto image) directly. uuu -b emmc_all wic
+ * Add 'upload' fastboot command support
+ * Support uboot that use plugin initialize ddr
+ * Support simple logical check in uuu script
+
+==== Bug fixes
+ * fix buildin script bz2 have not replaced with bz2\* if path included space
+ * fixed #284: deadloop when using built-in script with filename include _
+ * Fix a potential crash if open usb device 400ms after detect attached
+ * fix uuu return success even ucp failure
+
 === 1.4.139
 ==== New features
  * Add help option -IgSerNum to set windows registry to ignore serial number above too much entry in register when burn many boards.
