@@ -66,6 +66,8 @@
     uuu FB: download –f imx8qxp_mek.dtb
     uuu FB: acmd booti ${loadaddr} - ${fdt_addr}
 
+Notes: Linux/Mac user need add \ before $ to avoid shell replace environment variable.
+
 Extended environment for fastboot
 
     fastboot_buffer      Image download address
