@@ -139,6 +139,14 @@ $ ./cst --i u-boot-csf.txt --o u-boot-csf.bin
 $ ./mod_4_mfgtool.sh set_dcd_addr u-boot-dtb.imx
 ....
 
+For the i.MX devices supporting the skip DCD command (i.MX7D, i.MX6UL/ULL, i.MX8MQ and
+i.MX7ULP), there is no need to do any modification, UUU tool can download the binary directly.
+
+NOTICE: For i.MX7D only, due to an erratum, the UUU download DCD address (0x00911000) is not aligned with the DCD address in u-boot (0x00910000), there are two options:
+
+* use the command to specify the DCD address, uuu boot -f u-boot-signed.imx -dcdaddr 0x00911000
+* change the csf DCD address when signing the u-boot: Blocks = 0x00911000 0x0000002c 0x000001c4 "u-boot-dtb.imx
+
 === SDPU\SDPV:  uboot implement simplified ROM SDP protocol
        
 Uboot implemented i.MX 6/7 ROM SDP protocol. The support command the same as SDP.
