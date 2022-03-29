@@ -1,3 +1,15 @@
+=== 1.4.193
+==== New features
+ * Add NXP FB/FBK/SDPV device PID
+ 
+==== Bug fixes
+ * Fixed 314 Corrupt image with larger transfer sizes at sdp(s)
+ * Fixed missed true at else branch at built-in fat_write script and nand_burn_loader
+ * Fixed invalid progress percentage in verbose mode
+ * Fixed QSPI flashing script
+ * Fix #297 print error when run quit cmd in shell mode
+ * Fix #180 support check getval return value
+
 === 1.4.165
 ==== New features
  * Burn wic file(after 2021 Q4 yocto image) directly. uuu -b emmc_all wic
