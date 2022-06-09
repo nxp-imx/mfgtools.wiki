@@ -6,6 +6,13 @@ Built in config:
         ==================================================
         SDPS:    MX8QXP          0x1fc9  0x012f  [0x0002..0xffff]
         SDPS:    MX8QM           0x1fc9  0x0129  [0x0002..0xffff]
+        SDPS:    MX8DXL          0x1fc9  0x0147
+        SDPS:    MX28            0x15a2  0x004f
+        SDPS:    MX815           0x1fc9  0x013e
+        SDPS:    MX865           0x1fc9  0x0146
+        SDPS:    MX8ULP          0x1fc9  0x014a
+        SDPS:    MX8ULP          0x1fc9  0x014b
+        SDPS:    MX93            0x1fc9  0x014e
         SDP:     MX7D            0x15a2  0x0076
         SDP:     MX6Q            0x15a2  0x0054
         SDP:     MX6D            0x15a2  0x0061
@@ -19,11 +26,18 @@ Built in config:
         SDP:     MX8MM           0x1fc9  0x0134
         SDP:     MX8MQ           0x1fc9  0x012b
         SDPU:    SPL             0x0525  0xb4a4  [0x0000..0x04ff]
-        SDPV:    SPL1            0x0525  0xb4a4  [0x0500..0xffff]
+        SDPV:    SPL1            0x0525  0xb4a4  [0x0500..0x9998]
+        SDPV:    SPL1            0x1fc9  0x0151  [0x0500..0x9998]
+        SDPU:    SPL             0x0525  0xb4a4  [0x9999..0x9999]
+        SDPU:    SPL             0x3016  0x1001  [0x0000..0x04ff]
+        SDPV:    SPL1            0x3016  0x1001  [0x0500..0x9998]
         FBK:                     0x066f  0x9afe
         FBK:                     0x066f  0x9bff
+        FBK:                     0x1fc9  0x0153
         FB:                      0x0525  0xa4a5
         FB:                      0x18d1  0x0d02
+        FB:                      0x3016  0x0001
+        FB:                      0x1fc9  0x0152
 ....
 
 .Table UUU Protocol to USB lower level Map
