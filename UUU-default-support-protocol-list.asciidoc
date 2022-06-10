@@ -192,6 +192,12 @@ acmd <any never returned uboot command, like booti, reboot>
 # partition "all" means whole device.
 flash [-raw2sparse] <partition> <filename>
 download -f <filename>
+crc -f <filename> [-format "mmc read $loadaddr"] 
+                  [-blksz 512][ -crcblock 0x4000000]
+                  [-seek 0] [-skip 0] [-nostop]
+                    seek          skip block number from storage
+                    skip          skips byte from -f
+                    nostop        continue check even if found mismatch
 ....
 
 **Some Uboot command need long time to finish. Default FB timeout is 2s. You can use below method to change timeout value
