@@ -254,7 +254,7 @@ FBK: ucmd source /tmp/mtd.sh; flash_erase /dev/mtd${nandrootfs} 0 0
 | Delay | Busy wait for millisecond 
 | SH/SHELL |  run external command
 | < |  stdout as command, such as "< echo ucmd print", which generally used for burn serial number 
-| @ |  using environment variable, such as "FBK:@ ucmd echo @MSG@" MSG will be replace by OS's environment.
+| @ |  using environment variable, such as "FBK:@ ucmd echo @MSG@" MSG will be replace by OS's environment variable.
 | error | show error message and exit
 | if | basic logic check, such as SDPS: if @chip@ == mx8qm then boot -f flash.bin.  Only support == and !=. only support one logic check
 |===
