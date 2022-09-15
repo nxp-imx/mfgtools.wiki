@@ -2,6 +2,7 @@
 ==== New features
  * Add zstd support
  * Add iMX93 support
+
 ==== Bug fixes
  * Fixed random crash when download bz2 from http
  * Fix crash when download speed slower than decompress speed and need resize buffer
