@@ -1,3 +1,11 @@
+=== 1.4.243
+==== New features
+ * Add zstd support
+ * Add iMX93 support
+==== Bug fixes
+ * Fixed random crash when download bz2 from http
+ * Fix crash when download speed slower than decompress speed and need resize buffer
+ 
 === 1.4.193
 ==== New features
  * Add NXP FB/FBK/SDPV device PID
