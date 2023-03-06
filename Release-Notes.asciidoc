@@ -1,3 +1,14 @@
+=== 1.5.21
+==== New features
+  * Reduce memory usage when burn single board with compressed Image.
+  * Http(s) prompt request username and passwords when require autherization. 
+
+==== Bug fixes
+  * fixed android super.img loop download 52byte after some block.
+  * fix memory leak cause by getaddrinfo.
+  * fix support of empty environment variables in Windows OS.
+  * fix crash when environment variable is last word in script
+
 === 1.4.243
 ==== New features
  * Add zstd support
