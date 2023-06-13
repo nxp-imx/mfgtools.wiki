@@ -1,3 +1,14 @@
+=== 1.5.104
+==== New fetaures
+  * Using github working flow action to do release.
+  * Expand upload command, like uploading the value of a specific variable.
+
+==== Bug fixes
+  * Fix segfault when boot data is zero in SDP.
+  * Fix issues when m_skip is not zero in fastboot.
+  * Fix issues when file size isn't divisible by block size in fastboot.
+  * Fix read uploaded data for FB.
+
 === 1.5.21
 ==== New features
   * Reduce memory usage when burn single board with compressed Image.
