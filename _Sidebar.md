@@ -6,7 +6,7 @@
 
 [[Example]]
 
-[[Sample-script]]
+[[Sample-scripts]]
 
 [[How-to-use-UUU-on-Windows]]
 
