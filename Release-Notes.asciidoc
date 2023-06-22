@@ -1,3 +1,8 @@
+=== 1.5.109
+   This is fixes up for 1.5.104
+      * static link c++ library in prebuild linux image
+      * provide armlinux version image
+
 === 1.5.104
 ==== New fetaures
   * Using github working flow action to do release.
