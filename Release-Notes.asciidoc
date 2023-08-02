@@ -1,7 +1,18 @@
+=== 1.5.125
+This is fixes up for 1.5.120
+
+   * force use old libusb to run at ubuntu 18.04
+
+=== 1.5.120
+==== New features
+  * Add built spinand command support
+  * parser [-t timeout] for all protocol
+
 === 1.5.109
-   This is fixes up for 1.5.104
-      * static link c++ library in prebuild linux image
-      * provide armlinux version image
+This is fixes up for 1.5.104
+
+  * static link c++ library in prebuild linux image
+  * provide armlinux version image
 
 === 1.5.104
 ==== New fetaures
