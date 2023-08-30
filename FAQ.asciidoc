@@ -132,6 +132,38 @@ If use bz2 or zip file, it is possible out of memory.
 Please increase swap partition size in linux.
 increase virtual memory size in windows.
 
+* **How to write emmc to second boot partition**
+
+....
+FB: ucmd setenv fastboot_dev mmc
+FB: ucmd setenv mmcdev $emmc_dev
+
+FB: ucmd echo flashing first parttion
+
+FB: ucmd setenv fastboot_buffer $loadaddr
+FB: download -f imx-boot.bin
+FB: ucmd setexpr fastboot_blk $fastboot_bytes
+FB: ucmd setexpr fastboot_blk $fastboot_blk + 0x1FF
+FB: ucmd setexpr fastboot_blk $fastboot_blk / 0x200
+FB: ucmd mmc dev $emmc_dev 1
+FB: ucmd echo fastboot_buffer: $fastboot_buffer
+FB: ucmd echo fastboot_blk: $fastboot_blk
+FB: ucmd mmc write $fastboot_buffer 0 $fastboot_blk
+
+FB: ucmd echo flashing second parttion
+
+FB: download -f imx-boot-ALTERNATE.bin
+FB: ucmd setexpr fastboot_blk $fastboot_bytes
+FB: ucmd setexpr fastboot_blk $fastboot_blk + 0x1FF
+FB: ucmd setexpr fastboot_blk $fastboot_blk / 0x200
+FB: ucmd mmc dev $emmc_dev 2
+FB: ucmd mmc write $fastboot_buffer 0 $fastboot_blk
+
+FB: ucmd mmc partconf $emmc_dev 1 1 0
+
+FB: Done
+....
+
 * **How to use uuu in docker**
 
 libusb need udev event to get new devices appeared.
