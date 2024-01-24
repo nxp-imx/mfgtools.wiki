@@ -1,3 +1,10 @@
+=== 1.5.163
+==== New features
+  * Support yocto bmap file to skip unused block
+  * Support i.MX95
+==== Bug fixes
+  * Fixed usb pipe error when download image with FCB
+
 === 1.5.125
 This is fixes up for 1.5.120
 
