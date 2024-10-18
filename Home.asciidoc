@@ -70,36 +70,37 @@ uuu L4.9.123_2.3.0_8mm-ga.zip
 
 For more usage details, please refer to the link:Example[].
 
-=== Typical Script
+=== UUU Script
 
-uuu's script is plain text file
+UUU scripts are simple plain text files.
 
-**first line must be
-....
+**The first line must be:**
+.... 
 uuu_version 1.0.1
+.... 
+
+The version number specifies the minimum UUU version required to parse and run the script.
+
+After that, include the UUU commands.
+
+UUU commands follow this format:
 ....
-
-version number represent the minimum uuu version that uuu can parse this script.
-
-Then flow uuu commands.
-
-UUU command format as
-
 PROTOCOL: CMD
-
-The below is example to boot uboot for imx6 and imx7. 
 ....
+
+Here’s an example script for booting U-Boot on i.MX6 and i.MX7:
+.... 
 uuu_version 1.0.1
 SDP: dcd -f u-boot.imx
 SDP: write -f u-boot.imx -ivt 0
 SDP: jump -f u-boot.imx -ivt 0
-....
+.... 
 
-more sample scripts see link:Sample-script[]
+For more sample scripts, see: Sample-script[].
 
-The below table environment may be used when write uuu script
+The following table shows environment variables that may be useful when writing UUU scripts.
 
-.Table Fastboot environment
+.Table Android Fastboot environment
 |===
 | Variable | Description
 | `fastboot_dev` |   fastboot flash device, support mmc and sata
@@ -109,19 +110,10 @@ The below table environment may be used when write uuu script
 | `sd_dev`|          sd slot device number
 |===
 
-=== License
-
-uuu is licensed under the BSD license. See LICENSE.
-The BSD licensed prebuilt Windows binary version of uuu is statically linked with the LGPL libusb library, which remains LGPL.
-
-- bzip2 (BSD license) is from https://github.com/enthought/bzip2-1.0.6
-- zlib  (zlib license) is from https://github.com/madler/zlib.git
-- libusb (LGPL-2.1) is from  https://github.com/libusb/libusb.git
-
-=== What Firmware Need 
+=== Firmware Requirements
 [options="header"]
 |===
-| What you want  | Firmware Need
+| What you want  | Required Firmware
 | Download bootloader |  N/A
 | Burn Image to eMMC/SD | uboot with fastboot enable
 | Burn Image to qspi\spi\nor |  uboot with fastboot enable
@@ -131,7 +123,7 @@ The BSD licensed prebuilt Windows binary version of uuu is statically linked wit
 | Boot Linux kernel with nfs over USB | uboot with fastboot enable, initramfs
 |===
 
-(1) prefer enable fastboot. If ROM HID support write additional image to DDR place, you can write kernel\dtb\initramfs to ddr before jump to uboot. Enable fastboot give more flexibility to change kernel command line.   
+(1)  It’s recommended to enable fastboot. If the ROM HID supports writing additional images to DDR, you can load the kernel, DTB, and initramfs to DDR before jumping to U-Boot. Enabling fastboot provides more flexibility for modifying the kernel command line.
 
 === Setup auto parameter complete
 
@@ -154,7 +146,3 @@ Enjoy auto [tab] command complete by put below script into /etc/bash_completion.
   complete -o nospace -F _uuu_autocomplete  uuu
 ....
 
-=== L4.9.123_2.3.0_8MM GA
-
-It is first official BSP release to support uuu
-For L4.9.123_2.3.0_8MM GA with i.MX8M Mini, see <<How-to-use-UUU-on-Windows>>
