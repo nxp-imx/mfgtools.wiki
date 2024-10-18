@@ -25,50 +25,50 @@ https://github.com/NXPmicro/mfgtools/releases[PDF] version of the wiki content i
 
 *Windows 7 user please read link:WIN7-User-Guide[]*
 
-=== Typical Usage
+=== Common Usage
 
-Set board boot pin to serial download mode. Generally iMX ROM will fail back to usb serial download mode if boot failure. 
+Set the board's boot pin to USB serial download mode. In most cases, the iMX ROM will automatically fall back to USB serial download mode if there is a boot failure.
 
-Download uboot
+To download and boot U-Boot:
 ....
 uuu bootloader
 ....
 
-Burn uboot into emmc
+To burn U-Boot into eMMC:
 ....
 uuu -b emmc bootloader
 ....
 
-Burn bootimage into QSPI flash
+To burn the boot image into QSPI flash:
 ....
 uuu -b qspi qspi_bootloader
 ....
 
-Burn rootfs image into emmc
+To burn the root filesystem image into eMMC:
 ....
-uuu -b emmc_all bootloader rootfs.sdcard
-....
-
-Decompress rootfs image and burn into emmc (since 1.1.87)
-....
-uuu -b emmc_all bootloader rootfs.sdcard.bz2
+uuu -b emmc_all bootloader rootfs.wic
 ....
 
-Decompress rootfs image and burn into emmc without bootloader (since 1.4.146 and after 2021 Q4 yocto image)
+To decompress the root filesystem image and burn it into eMMC:
 ....
-uuu -b emmc_all rootfs.wic.bz2
+uuu -b emmc_all bootloader rootfs.wic.zstd
 ....
 
-**Notes: bootloader means bootable image, which included ROM required header. for imx6/7, it should be uboot.imx generally. for imx8qxp\imx8qm\imx8mm\im8mq, it is flash.bin. **
+To decompress the root filesystem image and burn it into eMMC without the bootloader (since version 1.4.146 and after 2021 Q4 Yocto image):
+....
+uuu -b emmc_all rootfs.wic.zstd
+....
 
-Burn release image into emmc
+**Notes:** "Bootloader" refers to a bootable image that includes the ROM-required header. For i.MX6 and i.MX7, this is typically `uboot.imx`, while for i.MX8QXP, i.MX8QM, i.MX8MM, and i.MX8MQ, it is `flash.bin`.
+
+To burn the release image into eMMC, use the following command:
 ....
 uuu L4.9.123_2.3.0_8mm-ga.zip
 .... 
 
-**Note: some release combine multi board into one zip package, you need use uuu release.zip/uuu.auto-<boardname>**
+**Note:** Some releases bundle multiple board configurations into a single zip package, use uuu release.zip/uuu.auto-<boardname>
 
-More usage please refer link:Example[]
+For more usage details, please refer to the link:Example[].
 
 === Typical Script
 
