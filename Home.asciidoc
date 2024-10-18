@@ -1,8 +1,8 @@
-Welcome to the UUU (Universal Update Utility). This is an evolution of MFGTools (aka MFGTools v3).
+Welcome to the UUU (Universal Update Utility), the next evolution of MFGTools, also known as MFGTools v3.
 
-UUU is Freescale/NXP I.MX Chip image deploy tools.
+UUU is a tool designed for deploying images on Freescale/NXP I.MX chips.
 
-With the time, the need for an update utility portable to Linux and Windows increased. UUU have the same usage on both Windows and Linux. It means the same script works on both OS.
+Over time, the demand for a cross-platform update utility that works seamlessly on both Linux and Windows has grown. UUU meets this need, offering identical functionality and usage on both operating systems, allowing the same scripts to run smoothly on either platform.
 
 UUU is **command line tools**. look like
 ....
@@ -14,9 +14,9 @@ Succues:0       Failure:3               Wait for Known USB Device Appear...
 2:1      1/5 [===>                        ] SDP: boot -f u-boot-imx7dsabresd_sd.imx ....
 ....
 
-UUU design as common library and UI. So user can easily integrate into their tools with uuu library. UUU also easy run in any scripts. 
+UUU is designed as a common library and UI, making it easy for users to integrate the UUU library into their own tools. It also seamlessly runs within any scripts.
 
-https://github.com/NXPmicro/mfgtools/releases[PDF] of wiki content also is available at release page. 
+https://github.com/NXPmicro/mfgtools/releases[PDF] version of the wiki content is available on the release page for convenience.
 
 === Running environment
 
