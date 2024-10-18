@@ -110,7 +110,7 @@ The following table shows environment variables that may be useful when writing 
 | `sd_dev`|          sd slot device number
 |===
 
-=== Firmware(Default it is uboot) Requirements
+=== Firmware(default it is uboot) Requirements
 [options="header"]
 |===
 | What you want  | Required Firmware
