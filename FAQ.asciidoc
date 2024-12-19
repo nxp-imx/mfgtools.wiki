@@ -8,9 +8,14 @@
 
   sudo uuu xxx
 
-* **Some iMX8mm(845) chip failure write at linux system**
+* **Failed with higher rate on i.MX8QXP C0 MEK board with Type-C port at linux system**
 
   Need apply ROM patch, contact FAE to get it.
+
+* **Some iMX8QXP chip failure write at linux system**
+
+  Linux Host PC to force USB driver behavior similar like Windows OS before connecting.
+  echo Y > /sys/module/usbcore/parameters/old_scheme_first
 
 * **How to use absolute path in scripts**
  
