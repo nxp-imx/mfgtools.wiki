@@ -64,9 +64,10 @@ uuu [-d -m -v -bmap -no-bmap] -b[run] <emmc|emmc_all|fat_write|nand|nvme_all|qsp
 		arg0: _flexspi.bin  bootloader
 		arg1: _image[Optional]  image burn to fspinand, default is the same as bootloader
 	spl	boot spl and uboot
-		arg0: _flash.bin 
+		arg0: _flash.bin
 
 uuu -bshow <emmc|emmc_all|fat_write|nand|nvme_all|qspi|sd|sd_all|spi_nand|spl>
 	Show built-in script....
 
-Notes:  Some board supports super speed (USB3.0). USB 3.0 port path is difference USB 2.0. If use -m to filter port, you need add USB 3.0 port number otherwise fastboot will not be detected.  
+Notes:  Some board supports super speed (USB3.0). USB 3.0 port path is difference USB 2.0. If use -m to filter port, you need add USB 3.0 port number otherwise fastboot will not be detected.
+....
