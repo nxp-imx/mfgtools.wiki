@@ -9,9 +9,6 @@ The below simple map ucl2.xml to uuu script.
  
 | <CMD state="BootStrap" type="boot" body="BootStrap" file ="firmware/flash.bin" ifdev="MX8QXPB0">Loading boot image</CMD>
 | SDPS: boot -f flash.bin
- 
-| <CMD state="BootStrap" type="boot" body="BootStrap" file ="firmware/flash.bin" ifdev="MX8QXPB0">Loading boot image</CMD>
-| SDPS: boot -f flash.bin
 
 | <CMD state="BootStrap" type="boot" body="BootStrap" file ="firmware/flash.bin" ifdev="MX8MM">Loading U-boot</CMD>
 | SDP: boot -f flash.bin
