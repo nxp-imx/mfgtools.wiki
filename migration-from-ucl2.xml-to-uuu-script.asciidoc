@@ -110,7 +110,7 @@ FB: ucmd download -f fsl-imx8qxp.dtb
 
 FBK: ucp rootfs.tar.bz2 t:-
 
-| <CMD state="Updater" type="push" body="frf">Finishing rootfs write</CMD>
+| <CMD state="Updater" type="push" body="frs">Finishing rootfs write</CMD>
 | FBK: sync
 
 | <CMD state="Updater" type="push" body="$ umount /mnt/mmcblk0p2">Unmounting rootfs partition</CMD>
