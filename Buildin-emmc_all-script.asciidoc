@@ -1,6 +1,6 @@
 Referring https://github.com/nxp-imx/mfgtools/blob/master/uuu/emmc_burn_all.lst 
 
-## bmap
+== bmap
 
 A "block map" (bmap) of the image file, which essentially records which blocks of the file contain actual data and which are empty or contain only zeros.
 
@@ -8,7 +8,7 @@ https://github.com/yoctoproject/bmaptool
 
 bmap-file is created by yocto, which speeds up the flashing process.
 
-## Bootloader extraction
+== Bootloader extraction
 
 Some commands can extract the bootloader from the wic image.
 This is done by using the "tag" at the end of the bootloader.
@@ -17,7 +17,7 @@ https://github.com/nxp-upstream/meta-freescale/blob/master/classes/uuu_bootloade
 
 without the tag, uuu can't automatically extract the bootloader and you have to explicitly supply it when calling uuu.
 
-## General workflow:
+== General workflow:
 
 . load u-boot (="_flash.bin") into the RAM (using SDP/SDPU/SDPV protocol) and execute it.
 . in the last block of the file, you see the "FB" lines. This is the Fastboot protocol. It originates from the Android project, but is just a generic protocol to communicate with the bootloader:
@@ -25,20 +25,20 @@ https://docs.u-boot.org/en/latest/android/fastboot-protocol.html
 
 Here, you can see two commands being used: 
 
-### `ucmd`
+=== `ucmd`
 
 which just calls u-boot commands like `setenv` and `mmc`:
 https://docs.u-boot.org/en/latest/usage/cmd/env.html (`setenv `is an alias of `env set`)
 https://docs.u-boot.org/en/latest/usage/cmd/mmc.html
 
-### `flash`
+=== `flash`
 
 which writes data to the emmc:
 
 _flash.bin is the bootloader image (earlier, we wrote it only to RAM, now, we write it to mmc,)
 _image is the actual image 
 
-## EMMC bootloader partition
+== EMMC bootloader partition
 
 One more thing to note:
 the EMMC (or SD-card, which is similar) has "hardware partitions":
