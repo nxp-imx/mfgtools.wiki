@@ -14,6 +14,9 @@ include::Example[Example Usage]
 == Sample scripts
 include::Sample-scripts[Sample scripts]
 
+== Built-in scripts
+include::Buildin emmc_all script[Built-in scripts]
+
 == Supported protocol
 include::UUU-default-support-protocol-list[]
 
