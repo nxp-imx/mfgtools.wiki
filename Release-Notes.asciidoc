@@ -45,8 +45,7 @@
 - Add python binding
 
 === uuu_1.5.182 (stable)
-====
-This is hot fix for 1.5.181.
+==== his is hot fix for 1.5.181.
 - Fix "imx91" device name as "imx93" when -lsusb
 
 === uuu_1.5.181
