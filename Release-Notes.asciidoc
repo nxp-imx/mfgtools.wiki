@@ -1,3 +1,73 @@
+=== 1.5.233 (stable)
+==== New features
+- Update python wrap build to support arm64 build
+
+=== uuu_1.5.222
+==== bug fixes
+- script spi: check fastboot_bytes not fastboot_buffer to get the image size
+- script spi: only run the fastboot loop when downloading the large image.
+- Accessing freed memory in fastboot.c when use zip
+
+=== uuu_1.5.220
+==== Bug fixes
+- build for ubuntu 20.04 for old server
+
+=== uuu_1.5.219
+==== Bug fixes
+- fix python wrapper work action issue
+
+=== uuu_1.5.218
+==== new feature
+- build-in script spi-nor support big files.
+- update libusb to v1.0.29.
+
+==== Bug fixes
+- libuuu: Fix typo & compilation warning in error message.
+- fix: memory corruption in libuuu fastboot.
+- fix: change the return type of `load_bmap` to an integer.
+- fix: if-command comparison code by use uppercase.
+
+=== uuu_1.5.201 (stable)
+==== new feature
+- Support imx943 v2x image container
+
+==== Bug fixes
+- Reduce transfer size to 16k because chipidea usb driver limitation
+- Fix workflow pdf build error
+- Fix workflow arm build fail
+
+=== uuu_1.5.197
+==== new feature
+- Add iMX943 support
+
+=== uuu_1.5.191
+==== new feature
+- Add python binding
+
+=== uuu_1.5.182 (stable)
+====
+This is hot fix for 1.5.181.
+- Fix "imx91" device name as "imx93" when -lsusb
+
+=== uuu_1.5.181
+This is hot fix for 1.5.179.
+- Fix crash when get serial number at SPL/uboot if no serial_no
+
+=== uuu_1.5.179
+=== New feature
+- Provide macos arm prebuild version.
+
+=== 1.5.177
+==== New features
+  * Support i.MX91
+==== Bug fixes
+  * Fixed a crash with -d option when change back file
+
+=== 1.6.165 (stable)
+This is hot fix for 1.5.163.
+Static link tinyxml to avoid difference version ubuntu
+tinyxml version mismatch problem.
+
 === 1.5.163
 ==== New features
   * Support yocto bmap file to skip unused block
@@ -6,7 +76,7 @@
 ==== Bug fixes
   * Fixed usb pipe error when download image with FCB
 
-=== 1.5.125
+=== 1.5.125 (stable)
 This is fixes up for 1.5.120
 
    * force use old libusb to run at ubuntu 18.04
@@ -33,7 +103,7 @@ This is fixes up for 1.5.104
   * Fix issues when file size isn't divisible by block size in fastboot.
   * Fix read uploaded data for FB.
 
-=== 1.5.21
+=== 1.5.21 (stable)
 ==== New features
   * Reduce memory usage when burn single board with compressed Image.
   * Http(s) prompt request username and passwords when require autherization. 
